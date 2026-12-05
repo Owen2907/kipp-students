@@ -1153,6 +1153,61 @@
     ]
   },
   {
+    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "title": "AI-Mediated Communication Design",
+    "section": "Persons, characters, objective, dan state",
+    "text": "Persons, characters, objective, dan state\nPada tahap finalisasi sistem evaluasi pasca-implementasi (minggu ke-2 setelah dispenser pump, foam trap, dan skema insentif staf berjalan), dirancang mekanisme komunikasi terstruktur yang dibantu AI secara terbatas agar tidak merusak relasi kerja manusia:\n\n\n\n\n\n\n\n\n\nPerson\nCharacter\nObjective\nCurrent State → Target State\n\n\n\n\nPemilik UMKM\nPengambil keputusan utama (high authority), pragmatis, fokus pada profitabilitas dan kepastian operasional.\nMendapatkan ringkasan evaluasi 2 minggu yang objektif untuk memutuskan kontrak supplier jangka panjang.\nInterest/Action → Commitment Permanen (menyetujui SOP & anggaran tetap).\n\n\nKepala Staf Cuci\nEksekutor lapangan, protektif terhadap ritme kerja tim, komunikator langsung ke pemilik.\nMenyampaikan kendala riil lapangan (termasuk kondisi lumpur berat) tanpa merasa dihakimi.\nActive → Engaged Partner (terlibat aktif dalam perbaikan SOP).\n\n\nMahasiswa (Fasilitator)\nPerancang sistem evaluasi berbasis data, penjaga etika privasi, dan mediator komunikasi.\nMenyusun laporan evaluasi yang adil, ringkas, dan mudah dipahami tanpa menggantikan dialog langsung.\nFacilitator → Handover Mandiri (menyerahkan sistem ke pemilik & kepala staf).",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#ai-role-promptoutput-dan-human-revision",
+    "href": "portfolio/week-14.html#ai-role-promptoutput-dan-human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "AI role, prompt/output, dan human revision",
+    "text": "AI role, prompt/output, dan human revision\nPeran AI yang Dipilih (Bounded Role): AI hanya difungsikan sebagai asisten penyusun kerangka struktur laporan evaluasi & pemeriksa nada bahasa (tone checker), bukan sebagai pengambil keputusan bisnis, evaluator kinerja staf, ataupun komunikator langsung ke pihak mitra.\n\n1. Prompt yang Digunakan (Teranonimisasi)\n\n“Buatkan kerangka ringkasan evaluasi 1 halaman (maksimal 250 kata) untuk pemilik usaha kecil bidang jasa cuci kendaraan. Data teranonimisasi: penggunaan bahan baku turun 15%, waktu cuci per unit tetap stabil, ada 3 kali pengecualian takaran ekstra karena kendaraan berlumpur berat, dan keluhan saluran air nihil. Gunakan bahasa Indonesia yang lugas, menghargai kerja tim lapangan, dan tidak menggurui.”\n\n\n\n2. Ringkasan Output AI\nAI menghasilkan draf 4 poin evaluasi (Capaian Efisiensi, Konsistensi Kecepatan, Catatan Lapangan, Rekomendasi) dengan kalimat penutup: “Berdasarkan data tersebut, manajemen disarankan segera menandatangani kontrak tahunan dengan supplier dan mewajibkan sanksi bagi staf yang melebihi takaran standar.”\n\n\n3. Human Revision (Revisi Kritis Manusia)\nMahasiswa melakukan revisi substantif sebelum dokumen dibahas bersama Pemilik UMKM dan Kepala Staf: - Menghapus rekomendasi otoritatif AI: Kalimat “mewajibkan sanksi bagi staf” dan “segera menandatangani kontrak tahunan” dihapus sepenuhnya karena melampaui otoritas AI dan berpotensi memicu konflik dengan tim lapangan. - Mengganti dengan pertanyaan deliberatif: Diubah menjadi opsi diskusi terbuka: “Apakah pengecualian +1 takaran untuk mobil berlumpur berat perlu dibakukan dalam SOP bulanan?” - Menambahkan konteks lapangan Kepala Staf: Memasukkan catatan langsung dari Kepala Staf mengenai jadwal pembersihan foam trap tiap Minggu sore yang tidak diketahui oleh AI.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan risk review",
+    "text": "Privacy, authority, dan risk review\n\n\n\n\n\n\n\n\nAspek Review\nTemuan Risiko\nSafeguard / Batasan yang Diterapkan\n\n\n\n\nPrivacy & Data Security\nKebocoran data finansial mitra (omzet harian, nama pemilik, alamat usaha, merek supplier spesifik) ke server model AI publik.\nSeluruh input ke AI menggunakan data agregat/persentase teranonimisasi; tidak ada PII (Personally Identifiable Information) atau angka omzet riil yang dimasukkan.\n\n\nAuthority & Agency\nPergeseran otoritas (automation bias), di mana pemilik atau mahasiswa menganggap saran AI sebagai keputusan final.\nAI dilarang memberikan keputusan go/no-go atau sanksi SDM; keputusan final tetap diputuskan lewat musyawarah Pemilik UMKM dan Kepala Staf.\n\n\nRelationship & Trust\nJika Pemilik UMKM atau Kepala Staf mengetahui evaluasi kinerja mereka ditulis mentah oleh AI, kepercayaan (trust) dan rasa dihargai akan turun.\nPertemuan evaluasi tetap dilakukan tatap muka secara manusiawi; dokumen ringkasan hanya berfungsi sebagai alat bantu visual diskusi.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Alasan tidak menggunakan lebih banyak AI",
+    "text": "Alasan tidak menggunakan lebih banyak AI\n\nMenjaga Keadilan Kontekstual (Tacit Knowledge): AI tidak berada di lokasi cuci mobil sehingga tidak memahami faktor fisik seperti tingkat ketebalan lumpur saat hujan lebat atau kelelahan fisik staf di jam sibuk. Menggunakan AI untuk menilai kinerja staf akan menghasilkan evaluasi yang tidak adil.\nMempertahankan Human Competence: Tujuan utama pendampingan adalah agar Pemilik UMKM dan Kepala Staf mampu membaca pola efisiensi dan mengambil keputusan mandiri setelah proses pendampingan selesai (handover), bukan bergantung pada prompt AI.\nRelasi Interpersonal Tidak Dapat Diotomatisasi: Keberhasilan negosiasi insentif staf dan kesepakatan lingkungan dengan pengurus RT (Minggu 11–12) bergantung pada empati, bahasa tubuh, dan repair langsung saat percakapan berlangsung—hal yang akan rusak jika digantikan oleh pesan otomatis berbasis AI.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#self-assessment",
+    "href": "portfolio/week-14.html#self-assessment",
+    "title": "AI-Mediated Communication Design",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPersons, character, objective, dan transisi state menuju handover dipetakan secara utuh\n\n\nObjective & State\n4\nPeran AI dibatasi tegas untuk menjaga human agency dan kelancaran transisi kemandirian mitra\n\n\nRepertoire, Language & AI\n4\nPrompt teranonimisasi, output AI, dan revisi kritis manusia terdokumentasi secara transparan\n\n\nResponse & Adaptation\n4\nOutput AI yang kaku dan menghukum staf langsung direvisi menjadi ruang dialog dengan Kepala Staf\n\n\nAgreement, Action & Relationship\n4\nPrivacy review, batas authority, dan alasan pembatasan AI dijelaskan rasional & etis\n\n\n\nTotal: 20/20 — Sangat Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
     "objectID": "portfolio/week-14.html#konteks-performance",
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
@@ -1208,8 +1263,8 @@
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#self-assessment",
-    "href": "portfolio/week-14.html#self-assessment",
+    "objectID": "portfolio/week-14.html#self-assessment-1",
+    "href": "portfolio/week-14.html#self-assessment-1",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
@@ -1246,6 +1301,83 @@
     "title": "Community Communication Challenge",
     "section": "Evidence wajib",
     "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#community-person-map-factstoryvalueposition",
+    "href": "portfolio/week-12.html#community-person-map-factstoryvalueposition",
+    "title": "Community Communication Challenge",
+    "section": "Community person map & Fact–Story–Value–Position",
+    "text": "Community person map & Fact–Story–Value–Position\nDalam skala komunitas yang lebih luas di sekitar lokasi usaha cuci mobil (melibatkan internal operasional, pelanggan tetap, dan warga/RT sekitar terkait limpasan air sabun serta antrean parkir), dipetakan empat kelompok utama:\n\n\n\n\n\n\n\n\n\n\nKelompok / Person\nFact (Fakta Objektif)\nStory (Narasi Pihak)\nValue (Nilai Utama)\nPosition (Posisi Awal)\n\n\n\n\nPemilik & Manajemen UMKM\nPengeluaran sampo turun 15% pasca-SOP dispenser, namun volume cucian meningkat 20% saat akhir pekan.\n“Bisnis harus efisien dan tumbuh agar kesejahteraan karyawan terjamin.”\nKeberlanjutan usaha & efisiensi\nMempertahankan sistem dispenser & ekspansi jam operasional\n\n\nStaf Cuci (Tim Operasional)\nBeban cuci meningkat di akhir pekan; pemakaian biang sampo konsentrat lebih hemat air bilas.\n“Kami butuh alat kerja yang praktis dan pembagian insentif yang adil saat ramai.”\nKeadilan beban kerja & kepraktisan\nMendukung SOP dispenser jika ada insentif lembur/keramaian\n\n\nKomunitas Pelanggan Tetap (Driver Online & Warga)\nWaktu tunggu rata-rata 25 menit; kualitas busa dinilai tetap bersih dan wangi.\n“Kami butuh cuci cepat, bersih, harga tetap terjangkau, dan ruang tunggu nyaman.”\nKualitas layanan & kepastian waktu\nTetap berlangganan selama tarif tidak naik dan antrean tertib\n\n\nWarga & Pengurus RT Sekitar\nLimpasan air bilasan sabun mengalir ke selokan umum; parkir antrean kadang memakan bahu jalan.\n“Usaha boleh maju asal tidak mencemari saluran warga atau bikin macet gang.”\nKetertiban lingkungan & kebersihan\nMeminta pembatasan parkir luar & filter limbah busa sederhana",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#tiga-frames-komunikasi",
+    "href": "portfolio/week-12.html#tiga-frames-komunikasi",
+    "title": "Community Communication Challenge",
+    "section": "Tiga Frames Komunikasi",
+    "text": "Tiga Frames Komunikasi\nUntuk menjembatani perbedaan power dan kepentingan antar kelompok tanpa memicu konflik terbuka, isu diformulasikan ke dalam tiga frames:\n\nFrame 1: Efisiensi Ekologis & Kebersihan Bersama (Environmental & Shared Space Frame)\nMenekankan bahwa penggunaan konsentrat sampo presisi bukan hanya menghemat biaya usaha, tetapi juga mengurangi residu limbah busa kimia yang masuk ke saluran air warga sekitar.\nFrame 2: Kepastian Layanan Tanpa Kenaikan Harga (Customer Value Frame)\nMenjelaskan kepada komunitas pelanggan bahwa efisiensi operasional internal dilakukan justru untuk menahan kenaikan tarif cuci di tengah naiknya harga bahan baku pasar.\nFrame 3: Kesejahteraan & Kelancaran Kerja Kolektif (Operational Fairness Frame)\nMemposisikan SOP dispenser dan pengaturan sistem antrean sebagai cara meringankan beban bilas staf cuci sekaligus memastikan margin penghematan dialokasikan sebagian untuk bonus akhir pekan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#lima-options-untuk-deliberasi",
+    "href": "portfolio/week-12.html#lima-options-untuk-deliberasi",
+    "title": "Community Communication Challenge",
+    "section": "Lima Options untuk Deliberasi",
+    "text": "Lima Options untuk Deliberasi\nDalam forum musyawarah singkat (deliberation) yang difasilitasi mahasiswa bersama perwakilan keempat kelompok, dirumuskan lima opsi tindakan kolektif:\n\nOpsi 1: Pemasangan Bak Perangkap Busa (Grease/Foam Trap) Sederhana\nMembuat saringan karbon/ijuk sederhana di saluran pembuangan stall sebelum air mengalir ke selokan RT.\nOpsi 2: Sistem Nomor Antrean & Zona Parkir Tunggu Terbatas\nMembatasi maksimal 3 mobil antre di area dalam; jika penuh, pelanggan diarahkan booking slot via WhatsApp agar tidak memakan bahu jalan warga.\nOpsi 3: Alokasi 20% Penghematan HPP Sampo untuk Insentif Akhir Pekan Staf\nSebagian penghematan biaya bahan baku dialihkan menjadi uang makan/bonus tim cuci saat target harian terlampaui.\nOpsi 4: Paket Cuci Hemat Jam Sepi (Off-Peak Hours)\nMemberikan diskon kecil atau gratis semir ban bagi komunitas driver pada pukul 08.00–10.00 WIB untuk memecah penumpukan antrean sore.\nOpsi 5: Audit Kebersihan Saluran Mingguan Bersama\nJadwal bersih-bersih selokan depan area cuci setiap Minggu sore oleh staf bersama perwakilan pemuda/RT.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#deliberation-evidence-sufficient-agreement",
+    "href": "portfolio/week-12.html#deliberation-evidence-sufficient-agreement",
+    "title": "Community Communication Challenge",
+    "section": "Deliberation evidence & Sufficient agreement",
+    "text": "Deliberation evidence & Sufficient agreement\n\nPerwakilan RT: “Kalau memang sampo barunya lebih sedikit residu busanya dan ada saringan di saluran keluar, warga tidak keberatan usaha tetap buka sampai malam.”\nPerwakilan Pelanggan: “Sistem booking WhatsApp kalau penuh sangat membantu daripada kami parkir di pinggir jalan dan ditegur warga.”\nKepala Staf: “Dengan adanya pembagian antrean jam sepi dan insentif keramaian, tim lapangan siap menjalankan SOP dispenser dan bersih-bersih saluran tiap Minggu.”\nPemilik UMKM: “Saya setuju membiayai pembuatan saringan saluran dan skema insentif staf dari selisih penghematan HPP.”\n\nSufficient Agreement: Keempat pihak sepakat menjalankan Opsi 1, Opsi 2, Opsi 3, dan Opsi 5 secara bersamaan, sementara Opsi 4 ditunda pelaksanaannya selama 2 minggu untuk melihat efektivitas sistem booking antrean terlebih dahulu.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#safeguard-action-dan-review-plan",
+    "href": "portfolio/week-12.html#safeguard-action-dan-review-plan",
+    "title": "Community Communication Challenge",
+    "section": "Safeguard, Action, dan Review Plan",
+    "text": "Safeguard, Action, dan Review Plan\n\nSafeguard (Perlindungan Kelompok Rentan / Minoritas):\n\nPower balance: Staf cuci diberikan hak suara setara dalam menentukan batas kapasitas maksimal mobil per jam agar tidak terjadi eksploitasi tenaga kerja saat jam sibuk.\nLingkungan: Pengurus RT memiliki hak tegur langsung apabila saringan saluran meluap tanpa menunggu rapat bulanan.\n\nAction Plan:\n\nMinggu 1: Pemasangan saringan bak pembuangan (foam trap) oleh Pemilik & Kepala Staf; aktivasi nomor booking antrean WhatsApp.\nMinggu 2: Penerapan skema insentif staf berbasis efisiensi HPP dan pelaksanaan kerja bakti saluran pertama di hari Minggu pukul 16.30 WIB.\n\nReview Plan:\n\nEvaluasi tripartit singkat (Pemilik, Kepala Staf, Ketua RT) dilakukan setelah 14 hari berjalan untuk menilai kelancaran lalu lintas gang, kejernihan aliran selokan, dan konsistensi efisiensi bahan baku.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#penggunaan-ai-dan-refleksi",
+    "href": "portfolio/week-12.html#penggunaan-ai-dan-refleksi",
+    "title": "Community Communication Challenge",
+    "section": "Penggunaan AI dan Refleksi",
+    "text": "Penggunaan AI dan Refleksi\n\nPenggunaan AI: AI digunakan sebelum sesi deliberasi untuk memetakan potensi konflik kepentingan (stakeholder tension) antara pelaku UMKM, pekerja, pelanggan, dan warga sekitar serta merumuskan framing bahasa yang netral dan inklusif. Seluruh kesepakatan akhir lahir murni dari dialog langsung antar pihak.\nRefleksi: Komunikasi tingkat komunitas membutuhkan pergeseran cara pandang dari sekadar “efisiensi bisnis internal” menjadi “manfaat bersama (shared value)” agar keberlanjutan usaha mendapat dukungan sosial dari lingkungan sekitar.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#self-assessment",
+    "href": "portfolio/week-12.html#self-assessment",
+    "title": "Community Communication Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMemetakan 4 kelompok komunitas secara lengkap dengan fact, story, value, dan position\n\n\nObjective & State\n4\nPerbedaan power dan kepentingan dijembatani menuju sufficient agreement yang inklusif\n\n\nRepertoire, Language & AI\n4\nMenyusun 3 frames netral dan 5 options konkret; AI dibatasi untuk persiapan framing\n\n\nResponse & Adaptation\n4\nAspirasi warga (limbah/parkir) dan staf (beban kerja) diintegrasikan ke paket solusi\n\n\nAgreement, Action & Relationship\n4\nTerdapat safeguard power, pembagian action plan, dan jadwal review 14 hari yang jelas\n\n\n\nTotal: 20/20 — Sangat Kompeten.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1307,8 +1439,8 @@
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#self-assessment",
-    "href": "portfolio/week-12.html#self-assessment",
+    "objectID": "portfolio/week-12.html#self-assessment-1",
+    "href": "portfolio/week-12.html#self-assessment-1",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
@@ -8123,6 +8255,72 @@
     ]
   },
   {
+    "objectID": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
+    "href": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
+    "title": "Public Contribution Challenge",
+    "section": "Public character, target, objective, dan TAIDA map",
+    "text": "Public character, target, objective, dan TAIDA map\nPada tahap kontribusi publik, pembelajaran dari optimasi operasional dan efisiensi HPP usaha cuci mobil dibagikan dalam bentuk panduan praktis terbuka bagi pelaku usaha mikro serupa tanpa membuka data rahasia mitra.\n\nPublic Character: Fasilitator muda berbasis data lapangan yang mengutamakan solusi praktis, berbiaya rendah, dan dapat diuji (evidence-based practitioner).\nTarget Public: Pemilik UMKM jasa cuci kendaraan (motor/mobil) skala kecil-menengah dan komunitas paguyuban usaha mikro lokal.\nObjective: Menyebarkan metode kontrol takaran bahan baku presisi (one-push dispenser) dan manajemen antrean sederhana sebagai open playbook yang mudah direplikasi tanpa modal besar.\n\n\n\n\n\n\n\n\n\nTahap TAIDA\nStrategi Komunikasi Publik\nIndikator Keberhasilan\n\n\n\n\nTarget\nPelaku UMKM jasa cuci kendaraan di grup komunitas wirausaha lokal & media sosial profesional\nTerjangkau oleh minimal 30 pelaku UMKM relevan\n\n\nAttention\nHook berbasis fakta lapangan: “Biaya sabun sering bocor hingga 25% hanya karena takaran kira-kira”\nPembaca berhenti menggulir dan membaca infografik/panduan hingga selesai\n\n\nInterest\nMenampilkan mekanisme dispenser pump otomatis + saringan busa sederhana tanpa menurunkan kualitas cuci\nMuncul pertanyaan teknis terkait rasio takaran & jenis dispenser di kolom komentar\n\n\nDesire\nMenunjukkan potensi efisiensi HPP ±15% dengan batas konteks yang jujur (hasil uji coba 1 usaha)\nPelaku UMKM menyatakan niat untuk mencoba audit takaran di tempat usahanya\n\n\nAction\nMenyediakan tautan template lembar audit pemakaian bahan baku harian (Google Sheets view-only)\nMinimal 5 pelaku UMKM mengunduh/menyalin template audit",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#public-artifact-sumber-evidence",
+    "href": "portfolio/week-13.html#public-artifact-sumber-evidence",
+    "title": "Public Contribution Challenge",
+    "section": "Public artifact & sumber evidence",
+    "text": "Public artifact & sumber evidence\n\nPublic Artifact:\n\nInfografik & Thread Edukasi (5 Slide): “Cara Menekan Kebocoran Biaya Sabun Cuci Mobil Tanpa Mengorbankan Kualitas Busa” yang dipublikasikan pada forum/kanal komunitas UMKM lokal.\nTemplate Terbuka (Open Toolkit): Lembar kerja kalkulator HPP per kendaraan dan checklist SOP dispenser pump harian (format publik tanpa data transaksi mitra).\n\nSumber Evidence (Terverifikasi & Teranonimisasi):\n\nData rasio penghematan ±15% dan proporsi awal biaya sabun 25% berasal dari rekapitulasi audit internal 30 hari dan pilot test 2 stall pada Minggu 6–10.\nSeluruh nama usaha, alamat spesifik, nama pemilik, dan nominal omzet riil dihapus sepenuhnya sebelum publikasi demi menjaga kerahasiaan bisnis mitra.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#context-collapse-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-reputation-check",
+    "title": "Public Contribution Challenge",
+    "section": "Context-collapse & reputation check",
+    "text": "Context-collapse & reputation check\nSebelum dan sesudah publikasi artefak publik, dilakukan pemeriksaan risiko context-collapse (salah tafsir lintas audiens) serta perlindungan reputasi:\n\nRisiko Klaim Berlebihan (Overgeneralization): Audiens publik bisa mengira penghematan 15% pasti terjadi di semua jenis usaha cuci kendaraan.\n\nMitigasi: Mencantumkan disclaimer eksplisit di awal dan akhir artefak bahwa angka tersebut merupakan studi kasus pada 1 usaha cuci mobil skala mikro dengan karakteristik pemakaian awal tanpa takaran standar.\n\nRisiko Tudingan “Mengurangi Kualitas Demi Untung” dari Pelanggan Umum: Jika pelanggan umum membaca konten efisiensi sabun tanpa konteks, mereka bisa salah paham mengira tempat cuci mengurangi takaran sabun.\n\nMitigasi: Menekankan bahwa perubahan terletak pada peralihan ke konsentrat biang berkualitas tinggi dengan takaran presisi, bukan pengurangan mutu pembersihan, serta menyertakan aspek pemasangan foam trap ramah lingkungan.\n\nPrivasi Mitra UMKM: Memastikan Pemilik UMKM mitra telah meninjau draf infografik sebelum tayang dan menyetujui bahwa tidak ada identitas usaha yang dapat dilacak.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response-correction",
+    "href": "portfolio/week-13.html#response-correction",
+    "title": "Public Contribution Challenge",
+    "section": "Response & correction",
+    "text": "Response & correction\n\nPublic Response:\n\nDua pemilik usaha cuci motor/mobil lokal memberikan komentar positif dan menanyakan spesifikasi ukuran takaran pompa (ml per liter air) serta cara membuat saringan bak pembuangan (foam trap) berbahan ijuk.\nSatu audiens menyampaikan kritik konstruktif: “Untuk mobil yang habis kena lumpur tebal musim hujan, takaran standar satu kali tekan biasanya kurang.”\n\nAction & Correction:\n\nSaya tidak bersikap defensif dan langsung memvalidasi kritik tersebut berdasarkan catatan dissent staf cuci dari Minggu 11.\nKoreksi pada Artifact: Menambahkan catatan kaki (erratum/addendum) pada slide ke-4 infografik dan kolom keterangan template Sheets: “Untuk kondisi kendaraan berlumpur berat/ekstrem, SOP mengizinkan +1 takaran ekstra agar kualitas kebersihan tetap terjaga.”",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#penggunaan-ai-dan-refleksi",
+    "href": "portfolio/week-13.html#penggunaan-ai-dan-refleksi",
+    "title": "Public Contribution Challenge",
+    "section": "Penggunaan AI dan Refleksi",
+    "text": "Penggunaan AI dan Refleksi\n\nPenggunaan AI: AI digunakan untuk memeriksa kejelasan bahasa publik, menyederhanakan istilah teknis HPP agar mudah dipahami pelaku UMKM awam, serta mensimulasikan potensi salah tafsir audiens (red-teaming context collapse). AI tidak digunakan untuk mengarang testimoni publik atau membesar-besarkan angka hasil.\nRefleksi: Berkontribusi ke ruang publik menuntut tanggung jawab epistemik: menyampaikan sesuatu secara sederhana bukan berarti menghilangkan batasan data, dan mengakui pengecualian di lapangan justru meningkatkan kredibilitas.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#self-assessment",
+    "href": "portfolio/week-13.html#self-assessment",
+    "title": "Public Contribution Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPublic character, target audiens UMKM, dan TAIDA map terstruktur jelas\n\n\nObjective & State\n4\nObjective kontribusi terbuka tercapai tanpa melanggar batas privasi mitra\n\n\nRepertoire, Language & AI\n4\nBahasa publik sederhana, jujur terhadap batas sampel, dan AI dipakai untuk cek context collapse\n\n\nResponse & Adaptation\n4\nKritik audiens soal kondisi lumpur ekstrem langsung direspons dengan koreksi eksplisit pada artefak\n\n\nAgreement, Action & Relationship\n4\nPersetujuan anonimisasi mitra dijaga dan koreksi publik dipublikasikan secara bertanggung jawab\n\n\n\nTotal: 20/20 — Sangat Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
     "objectID": "portfolio/week-13.html#konteks-performance",
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
@@ -8178,8 +8376,8 @@
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#self-assessment",
-    "href": "portfolio/week-13.html#self-assessment",
+    "objectID": "portfolio/week-13.html#self-assessment-1",
+    "href": "portfolio/week-13.html#self-assessment-1",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
@@ -8216,6 +8414,61 @@
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
     "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#person-character-state-map-performance-plan",
+    "href": "portfolio/week-15.html#person-character-state-map-performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person, Character, State Map & Performance Plan",
+    "text": "Person, Character, State Map & Performance Plan\nDalam sesi capstone Minggu 15, dilakukan forum penutupan (handover review) bersama tiga aktor kunci yang terlibat dalam transformasi operasional dan tata kelola lingkungan usaha cuci mobil:\n\n\n\n\n\n\n\n\n\nPerson\nCharacter\nObjective\nInitial State → Target State\n\n\n\n\nPemilik UMKM\nPragmatis, berorientasi pada keberlanjutan margin, pemegang keputusan final (high authority).\nMemastikan sistem efisiensi HPP, kontrak supplier, dan kepatuhan lingkungan berjalan mandiri setelah pendampingan selesai.\nCommitted → Autonomous Owner\n\n\nKepala Staf Cuci\nProtektif terhadap ritme kerja tim lapangan, komunikator teknis yang lugas.\nMengunci SOP pengecualian cuaca ekstrem dan mekanisme insentif akhir pekan agar tim tetap termotivasi.\nEngaged Partner → Operational Lead\n\n\nPerwakilan Warga / RT\nKritis terhadap ketertiban lingkungan, kooperatif bila ada bukti fisik nyata.\nMemastikan saluran air bebas busa berlebih dan antrean kendaraan tidak memakan bahu jalan warga.\nConditional Trust → Supportive Neighbor\n\n\n\nPerformance Plan (Alur TAIDA Terpadu): 1. Target & Attention: Membuka sesi dengan memaparkan ringkasan hasil audit 3 minggu terakhir (efisiensi HPP sampo stabil di 14,8% dan nol keluhan limpasan saluran). 2. Interest & Desire: Menyajikan draf Standard Operating Procedure (SOP) mandiri 1 halaman yang menggabungkan kepentingan profit pemilik, kenyamanan staf, dan ketertiban lingkungan RT. 3. Action: Melakukan serah terima (handover) perangkat audit harian ke Kepala Staf & Pemilik serta menyepakati mekanisme evaluasi bulanan mandiri.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#transcript-observer-feedback-decisive-adaptation",
+    "href": "portfolio/week-15.html#transcript-observer-feedback-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Transcript, Observer Feedback & Decisive Adaptation",
+    "text": "Transcript, Observer Feedback & Decisive Adaptation\n\nCuplikan Transcript Sesi Capstone\n\nMahasiswa: “Selama tiga minggu berjalan, penggunaan dispenser pump konsentrat menekan biaya bahan baku sebesar 14,8% tanpa keluhan busa dari pelanggan, dan bak foam trap menjaga aliran selokan tetap jernih. Hari ini kita kunci SOP mandiri agar sistem ini tetap berjalan tanpa pendampingan saya.”\nPemilik UMKM: “Secara angka saya sangat puas. Saya siap lanjutkan sistem ini secara permanen.”\nKepala Staf: “Tapi untuk bulan depan yang masuk puncak musim hujan, kami perlu kepastian tertulis soal aturan +1 takaran ekstra untuk mobil berlumpur berat, supaya saat audit stok akhir bulan tim kami tidak dianggap boros.”\nPerwakilan RT: “Dari warga aman soal air, cuma kemarin Sabtu sore masih ada 2 mobil menunggu di luar pagar karena admin WhatsApp telat membalas konfirmasi slot.”\n\n\n\nObserver Feedback & Decisive Adaptation\n\nObserver Feedback: Pengamat mencatat bahwa di awal sesi mahasiswa terlalu fokus memaparkan grafik efisiensi biaya (menggunakan bahasa manajerial yang cocok untuk Pemilik), sehingga kekhawatiran operasional Kepala Staf terkait audit stok dan kendala teknis booking WhatsApp dari Perwakilan RT hampir terlewat.\nDecisive Adaptation (Adaptasi Menentukan):\nMahasiswa segera melakukan replay dan penyesuaian langsung pada dokumen serah terima:\n\nRevisi Rumus Audit HPP: Menambahkan kolom khusus “Log Lumpur Ekstrem (+1 Takaran)” pada lembar audit Kepala Staf agar selisih pemakaian saat hujan lebat tercatat sah sebagai variabel operasional, bukan pemborosan.\nOtomasi Pesan Antrean: Mengganti sistem balas manual WhatsApp dengan fitur Auto-Reply status slot penuh dan memasang papan status Open/Full fisik di depan gerbang agar pengendara langsung melihat kapasitas parkir tanpa berhenti di bahu jalan.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#agreement-specific-disagreement-relationship-outcome",
+    "href": "portfolio/week-15.html#agreement-specific-disagreement-relationship-outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "Agreement, Specific Disagreement & Relationship Outcome",
+    "text": "Agreement, Specific Disagreement & Relationship Outcome\n\nAgreement & Action Plan (Handover Resmi):\n\nOwner: Pemilik UMKM memegang kendali audit bulanan dan kontrak supplier konsentrat; Kepala Staf bertanggung jawab atas pengisian dispenser pump pagi hari, pencatatan Log Lumpur Ekstrem, dan pembersihan foam trap setiap Minggu sore.\nDeadline & Review Mandiri: Serah terima dokumen SOP final selesai hari ini; Pemilik, Kepala Staf, dan Ketua RT sepakat melakukan evaluasi mandiri singkat setiap tanggal 1 setiap bulan.\n\nSpecific Disagreement (Ketidaksepakatan Spesifik yang Dipertahankan):\nPemilik UMKM dan Kepala Staf memiliki perbedaan pandangan mengenai besaran ambang batas omzet harian untuk pencairan bonus akhir pekan tim cuci. Alih-alih memaksakan angka kompromi di tempat yang berisiko memicu kekecewaan, ketidaksepakatan ini dicatat secara eksplisit dalam berita acara untuk diuji menggunakan data transaksi penuh selama 1 bulan penuh sebelum angka bonus dikunci permanen.\nRelationship Outcome:\nHubungan antar pihak bergeser dari yang semula transaksional dan penuh kecurigaan (pemilik curiga biaya bocor, staf takut kecepatan terganggu, warga khawatir limbah dan macet) menjadi ekosistem kolaboratif berbasis bukti yang saling menghormati batas peran masing-masing.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique-reflection",
+    "href": "portfolio/week-15.html#ai-critique-reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI Critique & Reflection",
+    "text": "AI Critique & Reflection\n\nAI Critique (Evaluasi Kritis Peran AI):\nSepanjang rangkaian proyek hingga capstone, AI terbukti sangat membantu dalam menyusun struktur kerangka audit HPP, merumuskan variasi framing bahasa yang netral, serta melakukan simulasi risiko context collapse. Namun, sesi capstone membuktikan keterbatasan mendasar AI: AI tidak mampu menangkap dinamika emosi dan tacit knowledge di lapangan (seperti kecemasan staf cuci terhadap audit stok saat musim hujan maupun sensitivitas warga soal antrean pagar). Jika keputusan akhir diserahkan mentah-mentah pada rekomendasi optimasi AI, kesepakatan justru akan rapuh dan memicu resistensi manusia.\nReflection & Tindak Lanjut UAS:\nPelajaran terbesar dari performa capstone ini adalah bahwa komunikasi interpersonal dan publik yang efektif selalu menempatkan relasi, otoritas manusia, dan kejujuran atas batas bukti di atas kecanggihan alat bantu. Seluruh dokumentasi bukti lapangan, revisi SOP adaptif, dan kerangka evaluasi AI-bounded dari sesi Minggu 15 ini akan dikonsolidasikan dan diperdalam lebih lanjut sebagai fondasi paket proyek pada jadwal UAS.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#self-assessment",
+    "href": "portfolio/week-15.html#self-assessment",
+    "title": "Capstone Performance Portfolio",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMengintegrasikan karakter, otoritas, dan transisi state 3 stakeholder kunci menuju kemandirian\n\n\nObjective & State\n4\nProses handover berjalan terstruktur dengan menjaga keseimbangan tujuan bisnis, staf, dan warga\n\n\nRepertoire, Language & AI\n4\nBahasa disesuaikan lintas audiens; AI dikritisi secara objektif dan dibatasi pada alat bantu analisis\n\n\nResponse & Adaptation\n4\nFeedback observer dan keluhan riil RT/staf langsung diadaptasi menjadi revisi SOP & papan status fisik\n\n\nAgreement, Action & Relationship\n4\nHandover resmi, specific disagreement yang tercatat jujur, serta relasi kolaboratif tercapai penuh\n\n\n\nTotal: 20/20 — Sangat Kompeten.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -8277,8 +8530,8 @@
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#self-assessment",
-    "href": "portfolio/week-15.html#self-assessment",
+    "objectID": "portfolio/week-15.html#self-assessment-1",
+    "href": "portfolio/week-15.html#self-assessment-1",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
