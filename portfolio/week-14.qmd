@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -21,5 +21,57 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+## Persons, characters, objective, dan state
+
+Pada tahap finalisasi sistem evaluasi pasca-implementasi (minggu ke-2 setelah *dispenser pump*, *foam trap*, dan skema insentif staf berjalan), dirancang mekanisme komunikasi terstruktur yang dibantu AI secara terbatas agar tidak merusak relasi kerja manusia:
+
+| Person | Character | Objective | Current State → Target State |
+|---|---|---|---|
+| **Pemilik UMKM** | Pengambil keputusan utama (*high authority*), pragmatis, fokus pada profitabilitas dan kepastian operasional. | Mendapatkan ringkasan evaluasi 2 minggu yang objektif untuk memutuskan kontrak supplier jangka panjang. | **Interest/Action → Commitment Permanen** (menyetujui SOP & anggaran tetap). |
+| **Kepala Staf Cuci** | Eksekutor lapangan, protektif terhadap ritme kerja tim, komunikator langsung ke pemilik. | Menyampaikan kendala riil lapangan (termasuk kondisi lumpur berat) tanpa merasa dihakimi. | **Active → Engaged Partner** (terlibat aktif dalam perbaikan SOP). |
+| **Mahasiswa (Fasilitator)** | Perancang sistem evaluasi berbasis data, penjaga etika privasi, dan mediator komunikasi. | Menyusun laporan evaluasi yang adil, ringkas, dan mudah dipahami tanpa menggantikan dialog langsung. | **Facilitator → Handover Mandiri** (menyerahkan sistem ke pemilik & kepala staf). |
+
+## AI role, prompt/output, dan human revision
+
+**Peran AI yang Dipilih (*Bounded Role*):** AI hanya difungsikan sebagai **asisten penyusun kerangka struktur laporan evaluasi & pemeriksa nada bahasa (*tone checker*)**, bukan sebagai pengambil keputusan bisnis, evaluator kinerja staf, ataupun komunikator langsung ke pihak mitra.
+
+### 1. Prompt yang Digunakan (Teranonimisasi)
+> *"Buatkan kerangka ringkasan evaluasi 1 halaman (maksimal 250 kata) untuk pemilik usaha kecil bidang jasa cuci kendaraan. Data teranonimisasi: penggunaan bahan baku turun 15%, waktu cuci per unit tetap stabil, ada 3 kali pengecualian takaran ekstra karena kendaraan berlumpur berat, dan keluhan saluran air nihil. Gunakan bahasa Indonesia yang lugas, menghargai kerja tim lapangan, dan tidak menggurui."*
+
+### 2. Ringkasan Output AI
+AI menghasilkan draf 4 poin evaluasi (*Capaian Efisiensi, Konsistensi Kecepatan, Catatan Lapangan, Rekomendasi*) dengan kalimat penutup: *"Berdasarkan data tersebut, manajemen disarankan segera menandatangani kontrak tahunan dengan supplier dan mewajibkan sanksi bagi staf yang melebihi takaran standar."*
+
+### 3. Human Revision (Revisi Kritis Manusia)
+Mahasiswa melakukan revisi substantif sebelum dokumen dibahas bersama Pemilik UMKM dan Kepala Staf:
+- **Menghapus rekomendasi otoritatif AI:** Kalimat *"mewajibkan sanksi bagi staf"* dan *"segera menandatangani kontrak tahunan"* dihapus sepenuhnya karena melampaui otoritas AI dan berpotensi memicu konflik dengan tim lapangan.
+- **Mengganti dengan pertanyaan deliberatif:** Diubah menjadi opsi diskusi terbuka: *"Apakah pengecualian +1 takaran untuk mobil berlumpur berat perlu dibakukan dalam SOP bulanan?"*
+- **Menambahkan konteks lapangan Kepala Staf:** Memasukkan catatan langsung dari Kepala Staf mengenai jadwal pembersihan *foam trap* tiap Minggu sore yang tidak diketahui oleh AI.
+
+## Privacy, authority, dan risk review
+
+| Aspek Review | Temuan Risiko | Safeguard / Batasan yang Diterapkan |
+|---|---|---|
+| **Privacy & Data Security** | Kebocoran data finansial mitra (omzet harian, nama pemilik, alamat usaha, merek supplier spesifik) ke server model AI publik. | Seluruh input ke AI menggunakan data agregat/persentase teranonimisasi; tidak ada PII (*Personally Identifiable Information*) atau angka omzet riil yang dimasukkan. |
+| **Authority & Agency** | Pergeseran otoritas (*automation bias*), di mana pemilik atau mahasiswa menganggap saran AI sebagai keputusan final. | AI dilarang memberikan keputusan *go/no-go* atau sanksi SDM; keputusan final tetap diputuskan lewat musyawarah Pemilik UMKM dan Kepala Staf. |
+| **Relationship & Trust** | Jika Pemilik UMKM atau Kepala Staf mengetahui evaluasi kinerja mereka ditulis mentah oleh AI, kepercayaan (*trust*) dan rasa dihargai akan turun. | Pertemuan evaluasi tetap dilakukan tatap muka secara manusiawi; dokumen ringkasan hanya berfungsi sebagai alat bantu visual diskusi. |
+
+## Alasan tidak menggunakan lebih banyak AI
+
+1. **Menjaga Keadilan Kontekstual (*Tacit Knowledge*):** AI tidak berada di lokasi cuci mobil sehingga tidak memahami faktor fisik seperti tingkat ketebalan lumpur saat hujan lebat atau kelelahan fisik staf di jam sibuk. Menggunakan AI untuk menilai kinerja staf akan menghasilkan evaluasi yang tidak adil.
+2. **Mempertahankan *Human Competence*:** Tujuan utama pendampingan adalah agar Pemilik UMKM dan Kepala Staf mampu membaca pola efisiensi dan mengambil keputusan mandiri setelah proses pendampingan selesai (*handover*), bukan bergantung pada *prompt* AI.
+3. **Relasi Interpersonal Tidak Dapat Diotomatisasi:** Keberhasilan negosiasi insentif staf dan kesepakatan lingkungan dengan pengurus RT (Minggu 11–12) bergantung pada empati, bahasa tubuh, dan *repair* langsung saat percakapan berlangsung—hal yang akan rusak jika digantikan oleh pesan otomatis berbasis AI.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Persons, character, objective, dan transisi state menuju handover dipetakan secara utuh |
+| Objective & State | 4 | Peran AI dibatasi tegas untuk menjaga human agency dan kelancaran transisi kemandirian mitra |
+| Repertoire, Language & AI | 4 | Prompt teranonimisasi, output AI, dan revisi kritis manusia terdokumentasi secara transparan |
+| Response & Adaptation | 4 | Output AI yang kaku dan menghukum staf langsung direvisi menjadi ruang dialog dengan Kepala Staf |
+| Agreement, Action & Relationship | 4 | Privacy review, batas authority, dan alasan pembatasan AI dijelaskan rasional & etis |
+
+**Total: 20/20 — Sangat Kompeten.**
 
 {{< include ../includes/evidence-template.md >}}

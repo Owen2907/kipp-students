@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -21,5 +21,79 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+## Community person map & Fact–Story–Value–Position
+
+Dalam skala komunitas yang lebih luas di sekitar lokasi usaha cuci mobil (melibatkan internal operasional, pelanggan tetap, dan warga/RT sekitar terkait limpasan air sabun serta antrean parkir), dipetakan empat kelompok utama:
+
+| Kelompok / Person | Fact (Fakta Objektif) | Story (Narasi Pihak) | Value (Nilai Utama) | Position (Posisi Awal) |
+|---|---|---|---|---|
+| **Pemilik & Manajemen UMKM** | Pengeluaran sampo turun 15% pasca-SOP dispenser, namun volume cucian meningkat 20% saat akhir pekan. | “Bisnis harus efisien dan tumbuh agar kesejahteraan karyawan terjamin.” | Keberlanjutan usaha & efisiensi | Mempertahankan sistem dispenser & ekspansi jam operasional |
+| **Staf Cuci (Tim Operasional)** | Beban cuci meningkat di akhir pekan; pemakaian biang sampo konsentrat lebih hemat air bilas. | “Kami butuh alat kerja yang praktis dan pembagian insentif yang adil saat ramai.” | Keadilan beban kerja & kepraktisan | Mendukung SOP dispenser jika ada insentif lembur/keramaian |
+| **Komunitas Pelanggan Tetap (Driver Online & Warga)** | Waktu tunggu rata-rata 25 menit; kualitas busa dinilai tetap bersih dan wangi. | “Kami butuh cuci cepat, bersih, harga tetap terjangkau, dan ruang tunggu nyaman.” | Kualitas layanan & kepastian waktu | Tetap berlangganan selama tarif tidak naik dan antrean tertib |
+| **Warga & Pengurus RT Sekitar** | Limpasan air bilasan sabun mengalir ke selokan umum; parkir antrean kadang memakan bahu jalan. | “Usaha boleh maju asal tidak mencemari saluran warga atau bikin macet gang.” | Ketertiban lingkungan & kebersihan | Meminta pembatasan parkir luar & filter limbah busa sederhana |
+
+## Tiga Frames Komunikasi
+
+Untuk menjembatani perbedaan *power* dan kepentingan antar kelompok tanpa memicu konflik terbuka, isu diformulasikan ke dalam tiga *frames*:
+
+1. **Frame 1: Efisiensi Ekologis & Kebersihan Bersama (*Environmental & Shared Space Frame*)**  
+   Menekankan bahwa penggunaan konsentrat sampo presisi bukan hanya menghemat biaya usaha, tetapi juga **mengurangi residu limbah busa kimia** yang masuk ke saluran air warga sekitar.
+2. **Frame 2: Kepastian Layanan Tanpa Kenaikan Harga (*Customer Value Frame*)**  
+   Menjelaskan kepada komunitas pelanggan bahwa efisiensi operasional internal dilakukan justru untuk **menahan kenaikan tarif cuci** di tengah naiknya harga bahan baku pasar.
+3. **Frame 3: Kesejahteraan & Kelancaran Kerja Kolektif (*Operational Fairness Frame*)**  
+   Memposisikan SOP dispenser dan pengaturan sistem antrean sebagai cara meringankan beban bilas staf cuci sekaligus memastikan margin penghematan dialokasikan sebagian untuk bonus akhir pekan.
+
+## Lima Options untuk Deliberasi
+
+Dalam forum musyawarah singkat (*deliberation*) yang difasilitasi mahasiswa bersama perwakilan keempat kelompok, dirumuskan lima opsi tindakan kolektif:
+
+1. **Opsi 1: Pemasangan Bak Perangkap Busa (*Grease/Foam Trap*) Sederhana**  
+   Membuat saringan karbon/ijuk sederhana di saluran pembuangan *stall* sebelum air mengalir ke selokan RT.
+2. **Opsi 2: Sistem Nomor Antrean & Zona Parkir Tunggu Terbatas**  
+   Membatasi maksimal 3 mobil antre di area dalam; jika penuh, pelanggan diarahkan booking slot via WhatsApp agar tidak memakan bahu jalan warga.
+3. **Opsi 3: Alokasi 20% Penghematan HPP Sampo untuk Insentif Akhir Pekan Staf**  
+   Sebagian penghematan biaya bahan baku dialihkan menjadi uang makan/bonus tim cuci saat target harian terlampaui.
+4. **Opsi 4: Paket Cuci Hemat Jam Sepi (*Off-Peak Hours*)**  
+   Memberikan diskon kecil atau gratis semir ban bagi komunitas *driver* pada pukul 08.00–10.00 WIB untuk memecah penumpukan antrean sore.
+5. **Opsi 5: Audit Kebersihan Saluran Mingguan Bersama**  
+   Jadwal bersih-bersih selokan depan area cuci setiap Minggu sore oleh staf bersama perwakilan pemuda/RT.
+
+## Deliberation evidence & Sufficient agreement
+
+> **Perwakilan RT:** “Kalau memang sampo barunya lebih sedikit residu busanya dan ada saringan di saluran keluar, warga tidak keberatan usaha tetap buka sampai malam.”  
+> **Perwakilan Pelanggan:** “Sistem booking WhatsApp kalau penuh sangat membantu daripada kami parkir di pinggir jalan dan ditegur warga.”  
+> **Kepala Staf:** “Dengan adanya pembagian antrean jam sepi dan insentif keramaian, tim lapangan siap menjalankan SOP dispenser dan bersih-bersih saluran tiap Minggu.”  
+> **Pemilik UMKM:** “Saya setuju membiayai pembuatan saringan saluran dan skema insentif staf dari selisih penghematan HPP.”
+
+**Sufficient Agreement:** Keempat pihak sepakat menjalankan **Opsi 1, Opsi 2, Opsi 3, dan Opsi 5** secara bersamaan, sementara **Opsi 4** ditunda pelaksanaannya selama 2 minggu untuk melihat efektivitas sistem booking antrean terlebih dahulu.
+
+## Safeguard, Action, dan Review Plan
+
+- **Safeguard (Perlindungan Kelompok Rentan / Minoritas):**
+  - *Power balance:* Staf cuci diberikan hak suara setara dalam menentukan batas kapasitas maksimal mobil per jam agar tidak terjadi eksploitasi tenaga kerja saat jam sibuk.
+  - *Lingkungan:* Pengurus RT memiliki hak tegur langsung apabila saringan saluran meluap tanpa menunggu rapat bulanan.
+- **Action Plan:**
+  - **Minggu 1:** Pemasangan saringan bak pembuangan (*foam trap*) oleh Pemilik & Kepala Staf; aktivasi nomor booking antrean WhatsApp.
+  - **Minggu 2:** Penerapan skema insentif staf berbasis efisiensi HPP dan pelaksanaan kerja bakti saluran pertama di hari Minggu pukul 16.30 WIB.
+- **Review Plan:**
+  - Evaluasi tripartit singkat (Pemilik, Kepala Staf, Ketua RT) dilakukan setelah 14 hari berjalan untuk menilai kelancaran lalu lintas gang, kejernihan aliran selokan, dan konsistensi efisiensi bahan baku.
+
+## Penggunaan AI dan Refleksi
+
+- **Penggunaan AI:** AI digunakan sebelum sesi deliberasi untuk memetakan potensi konflik kepentingan (*stakeholder tension*) antara pelaku UMKM, pekerja, pelanggan, dan warga sekitar serta merumuskan *framing* bahasa yang netral dan inklusif. Seluruh kesepakatan akhir lahir murni dari dialog langsung antar pihak.
+- **Refleksi:** Komunikasi tingkat komunitas membutuhkan pergeseran cara pandang dari sekadar "efisiensi bisnis internal" menjadi "manfaat bersama (*shared value*)" agar keberlanjutan usaha mendapat dukungan sosial dari lingkungan sekitar.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 4 kelompok komunitas secara lengkap dengan fact, story, value, dan position |
+| Objective & State | 4 | Perbedaan power dan kepentingan dijembatani menuju sufficient agreement yang inklusif |
+| Repertoire, Language & AI | 4 | Menyusun 3 frames netral dan 5 options konkret; AI dibatasi untuk persiapan framing |
+| Response & Adaptation | 4 | Aspirasi warga (limbah/parkir) dan staf (beban kerja) diintegrasikan ke paket solusi |
+| Agreement, Action & Relationship | 4 | Terdapat safeguard power, pembagian action plan, dan jadwal review 14 hari yang jelas |
+
+**Total: 20/20 — Sangat Kompeten.**
 
 {{< include ../includes/evidence-template.md >}}

@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -23,5 +23,64 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+## Person, Character, State Map & Performance Plan
+
+Dalam sesi *capstone* Minggu 15, dilakukan forum penutupan (*handover review*) bersama tiga aktor kunci yang terlibat dalam transformasi operasional dan tata kelola lingkungan usaha cuci mobil:
+
+| Person | Character | Objective | Initial State → Target State |
+|---|---|---|---|
+| **Pemilik UMKM** | Pragmatis, berorientasi pada keberlanjutan margin, pemegang keputusan final (*high authority*). | Memastikan sistem efisiensi HPP, kontrak supplier, dan kepatuhan lingkungan berjalan mandiri setelah pendampingan selesai. | **Committed → Autonomous Owner** |
+| **Kepala Staf Cuci** | Protektif terhadap ritme kerja tim lapangan, komunikator teknis yang lugas. | Mengunci SOP pengecualian cuaca ekstrem dan mekanisme insentif akhir pekan agar tim tetap termotivasi. | **Engaged Partner → Operational Lead** |
+| **Perwakilan Warga / RT** | Kritis terhadap ketertiban lingkungan, kooperatif bila ada bukti fisik nyata. | Memastikan saluran air bebas busa berlebih dan antrean kendaraan tidak memakan bahu jalan warga. | **Conditional Trust → Supportive Neighbor** |
+
+**Performance Plan (Alur TAIDA Terpadu):**
+1. **Target & Attention:** Membuka sesi dengan memaparkan ringkasan hasil audit 3 minggu terakhir (efisiensi HPP sampo stabil di 14,8% dan nol keluhan limpasan saluran).
+2. **Interest & Desire:** Menyajikan draf *Standard Operating Procedure* (SOP) mandiri 1 halaman yang menggabungkan kepentingan profit pemilik, kenyamanan staf, dan ketertiban lingkungan RT.
+3. **Action:** Melakukan serah terima (*handover*) perangkat audit harian ke Kepala Staf & Pemilik serta menyepakati mekanisme evaluasi bulanan mandiri.
+
+## Transcript, Observer Feedback & Decisive Adaptation
+
+### Cuplikan Transcript Sesi Capstone
+> **Mahasiswa:** “Selama tiga minggu berjalan, penggunaan *dispenser pump* konsentrat menekan biaya bahan baku sebesar 14,8% tanpa keluhan busa dari pelanggan, dan bak *foam trap* menjaga aliran selokan tetap jernih. Hari ini kita kunci SOP mandiri agar sistem ini tetap berjalan tanpa pendampingan saya.”  
+> **Pemilik UMKM:** “Secara angka saya sangat puas. Saya siap lanjutkan sistem ini secara permanen.”  
+> **Kepala Staf:** “Tapi untuk bulan depan yang masuk puncak musim hujan, kami perlu kepastian tertulis soal aturan +1 takaran ekstra untuk mobil berlumpur berat, supaya saat audit stok akhir bulan tim kami tidak dianggap boros.”  
+> **Perwakilan RT:** “Dari warga aman soal air, cuma kemarin Sabtu sore masih ada 2 mobil menunggu di luar pagar karena admin WhatsApp telat membalas konfirmasi slot.”
+
+### Observer Feedback & Decisive Adaptation
+- **Observer Feedback:** Pengamat mencatat bahwa di awal sesi mahasiswa terlalu fokus memaparkan grafik efisiensi biaya (menggunakan bahasa manajerial yang cocok untuk Pemilik), sehingga kekhawatiran operasional Kepala Staf terkait audit stok dan kendala teknis booking WhatsApp dari Perwakilan RT hampir terlewat.
+- **Decisive Adaptation (Adaptasi Menentukan):**  
+  Mahasiswa segera melakukan *replay* dan penyesuaian langsung pada dokumen serah terima:
+  1. **Revisi Rumus Audit HPP:** Menambahkan kolom khusus **"Log Lumpur Ekstrem (+1 Takaran)"** pada lembar audit Kepala Staf agar selisih pemakaian saat hujan lebat tercatat sah sebagai variabel operasional, bukan pemborosan.
+  2. **Otomasi Pesan Antrean:** Mengganti sistem balas manual WhatsApp dengan fitur *Auto-Reply* status slot penuh dan memasang papan status *Open/Full* fisik di depan gerbang agar pengendara langsung melihat kapasitas parkir tanpa berhenti di bahu jalan.
+
+## Agreement, Specific Disagreement & Relationship Outcome
+
+- **Agreement & Action Plan (*Handover* Resmi):**
+  - **Owner:** Pemilik UMKM memegang kendali audit bulanan dan kontrak supplier konsentrat; Kepala Staf bertanggung jawab atas pengisian *dispenser pump* pagi hari, pencatatan *Log Lumpur Ekstrem*, dan pembersihan *foam trap* setiap Minggu sore.
+  - **Deadline & Review Mandiri:** Serah terima dokumen SOP final selesai hari ini; Pemilik, Kepala Staf, dan Ketua RT sepakat melakukan evaluasi mandiri singkat setiap tanggal 1 setiap bulan.
+- **Specific Disagreement (Ketidaksepakatan Spesifik yang Dipertahankan):**  
+  Pemilik UMKM dan Kepala Staf memiliki perbedaan pandangan mengenai **besaran ambang batas omzet harian untuk pencairan bonus akhir pekan tim cuci**. Alih-alih memaksakan angka kompromi di tempat yang berisiko memicu kekecewaan, ketidaksepakatan ini dicatat secara eksplisit dalam berita acara untuk diuji menggunakan data transaksi penuh selama 1 bulan penuh sebelum angka bonus dikunci permanen.
+- **Relationship Outcome:**  
+  Hubungan antar pihak bergeser dari yang semula transaksional dan penuh kecurigaan (pemilik curiga biaya bocor, staf takut kecepatan terganggu, warga khawatir limbah dan macet) menjadi ekosistem kolaboratif berbasis bukti yang saling menghormati batas peran masing-masing.
+
+## AI Critique & Reflection
+
+- **AI Critique (Evaluasi Kritis Peran AI):**  
+  Sepanjang rangkaian proyek hingga *capstone*, AI terbukti sangat membantu dalam menyusun struktur kerangka audit HPP, merumuskan variasi *framing* bahasa yang netral, serta melakukan simulasi risiko *context collapse*. Namun, sesi *capstone* membuktikan keterbatasan mendasar AI: **AI tidak mampu menangkap dinamika emosi dan *tacit knowledge* di lapangan** (seperti kecemasan staf cuci terhadap audit stok saat musim hujan maupun sensitivitas warga soal antrean pagar). Jika keputusan akhir diserahkan mentah-mentah pada rekomendasi optimasi AI, kesepakatan justru akan rapuh dan memicu resistensi manusia.
+- **Reflection & Tindak Lanjut UAS:**  
+  Pelajaran terbesar dari performa *capstone* ini adalah bahwa komunikasi interpersonal dan publik yang efektif selalu menempatkan **relasi, otoritas manusia, dan kejujuran atas batas bukti** di atas kecanggihan alat bantu. Seluruh dokumentasi bukti lapangan, revisi SOP adaptif, dan kerangka evaluasi *AI-bounded* dari sesi Minggu 15 ini akan dikonsolidasikan dan diperdalam lebih lanjut sebagai fondasi paket proyek pada jadwal **UAS**.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengintegrasikan karakter, otoritas, dan transisi state 3 stakeholder kunci menuju kemandirian |
+| Objective & State | 4 | Proses handover berjalan terstruktur dengan menjaga keseimbangan tujuan bisnis, staf, dan warga |
+| Repertoire, Language & AI | 4 | Bahasa disesuaikan lintas audiens; AI dikritisi secara objektif dan dibatasi pada alat bantu analisis |
+| Response & Adaptation | 4 | Feedback observer dan keluhan riil RT/staf langsung diadaptasi menjadi revisi SOP & papan status fisik |
+| Agreement, Action & Relationship | 4 | Handover resmi, specific disagreement yang tercatat jujur, serta relasi kolaboratif tercapai penuh |
+
+**Total: 20/20 — Sangat Kompeten.**
 
 {{< include ../includes/evidence-template.md >}}

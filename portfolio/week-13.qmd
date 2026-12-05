@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -21,5 +21,66 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
+
+## Public character, target, objective, dan TAIDA map
+
+Pada tahap kontribusi publik, pembelajaran dari optimasi operasional dan efisiensi HPP usaha cuci mobil dibagikan dalam bentuk panduan praktis terbuka bagi pelaku usaha mikro serupa tanpa membuka data rahasia mitra.
+
+- **Public Character:** Fasilitator muda berbasis data lapangan yang mengutamakan solusi praktis, berbiaya rendah, dan dapat diuji (*evidence-based practitioner*).
+- **Target Public:** Pemilik UMKM jasa cuci kendaraan (motor/mobil) skala kecil-menengah dan komunitas paguyuban usaha mikro lokal.
+- **Objective:** Menyebarkan metode kontrol takaran bahan baku presisi (*one-push dispenser*) dan manajemen antrean sederhana sebagai *open playbook* yang mudah direplikasi tanpa modal besar.
+
+| Tahap TAIDA | Strategi Komunikasi Publik | Indikator Keberhasilan |
+|---|---|---|
+| **Target** | Pelaku UMKM jasa cuci kendaraan di grup komunitas wirausaha lokal & media sosial profesional | Terjangkau oleh minimal 30 pelaku UMKM relevan |
+| **Attention** | Hook berbasis fakta lapangan: *"Biaya sabun sering bocor hingga 25% hanya karena takaran kira-kira"* | Pembaca berhenti menggulir dan membaca infografik/panduan hingga selesai |
+| **Interest** | Menampilkan mekanisme *dispenser pump* otomatis + saringan busa sederhana tanpa menurunkan kualitas cuci | Muncul pertanyaan teknis terkait rasio takaran & jenis dispenser di kolom komentar |
+| **Desire** | Menunjukkan potensi efisiensi HPP ±15% dengan batas konteks yang jujur (hasil uji coba 1 usaha) | Pelaku UMKM menyatakan niat untuk mencoba audit takaran di tempat usahanya |
+| **Action** | Menyediakan tautan template lembar audit pemakaian bahan baku harian (Google Sheets *view-only*) | Minimal 5 pelaku UMKM mengunduh/menyalin template audit |
+
+## Public artifact & sumber evidence
+
+- **Public Artifact:**  
+  1. **Infografik & Thread Edukasi (5 Slide):** *"Cara Menekan Kebocoran Biaya Sabun Cuci Mobil Tanpa Mengorbankan Kualitas Busa"* yang dipublikasikan pada forum/kanal komunitas UMKM lokal.
+  2. **Template Terbuka (Open Toolkit):** Lembar kerja kalkulator HPP per kendaraan dan *checklist* SOP *dispenser pump* harian (format publik tanpa data transaksi mitra).
+- **Sumber Evidence (Terverifikasi & Teranonimisasi):**
+  - Data rasio penghematan ±15% dan proporsi awal biaya sabun 25% berasal dari rekapitulasi audit internal 30 hari dan *pilot test* 2 *stall* pada Minggu 6–10.
+  - Seluruh nama usaha, alamat spesifik, nama pemilik, dan nominal omzet riil dihapus sepenuhnya sebelum publikasi demi menjaga kerahasiaan bisnis mitra.
+
+## Context-collapse & reputation check
+
+Sebelum dan sesudah publikasi artefak publik, dilakukan pemeriksaan risiko *context-collapse* (salah tafsir lintas audiens) serta perlindungan reputasi:
+
+1. **Risiko Klaim Berlebihan (*Overgeneralization*):** Audiens publik bisa mengira penghematan 15% pasti terjadi di semua jenis usaha cuci kendaraan.  
+   - *Mitigasi:* Mencantumkan *disclaimer* eksplisit di awal dan akhir artefak bahwa angka tersebut merupakan studi kasus pada 1 usaha cuci mobil skala mikro dengan karakteristik pemakaian awal tanpa takaran standar.
+2. **Risiko Tudingan "Mengurangi Kualitas Demi Untung" dari Pelanggan Umum:** Jika pelanggan umum membaca konten efisiensi sabun tanpa konteks, mereka bisa salah paham mengira tempat cuci mengurangi takaran sabun.  
+   - *Mitigasi:* Menekankan bahwa perubahan terletak pada **peralihan ke konsentrat biang berkualitas tinggi dengan takaran presisi**, bukan pengurangan mutu pembersihan, serta menyertakan aspek pemasangan *foam trap* ramah lingkungan.
+3. **Privasi Mitra UMKM:** Memastikan Pemilik UMKM mitra telah meninjau draf infografik sebelum tayang dan menyetujui bahwa tidak ada identitas usaha yang dapat dilacak.
+
+## Response & correction
+
+- **Public Response:**  
+  - Dua pemilik usaha cuci motor/mobil lokal memberikan komentar positif dan menanyakan spesifikasi ukuran takaran pompa (*ml per liter air*) serta cara membuat saringan bak pembuangan (*foam trap*) berbahan ijuk.
+  - Satu audiens menyampaikan kritik konstruktif: *"Untuk mobil yang habis kena lumpur tebal musim hujan, takaran standar satu kali tekan biasanya kurang."*
+- **Action & Correction:**  
+  - Saya tidak bersikap defensif dan langsung memvalidasi kritik tersebut berdasarkan catatan *dissent* staf cuci dari Minggu 11.
+  - **Koreksi pada Artifact:** Menambahkan catatan kaki (*erratum/addendum*) pada slide ke-4 infografik dan kolom keterangan template Sheets: *"Untuk kondisi kendaraan berlumpur berat/ekstrem, SOP mengizinkan +1 takaran ekstra agar kualitas kebersihan tetap terjaga."*
+
+## Penggunaan AI dan Refleksi
+
+- **Penggunaan AI:** AI digunakan untuk memeriksa kejelasan bahasa publik, menyederhanakan istilah teknis HPP agar mudah dipahami pelaku UMKM awam, serta mensimulasikan potensi salah tafsir audiens (*red-teaming context collapse*). AI tidak digunakan untuk mengarang testimoni publik atau membesar-besarkan angka hasil.
+- **Refleksi:** Berkontribusi ke ruang publik menuntut tanggung jawab epistemik: menyampaikan sesuatu secara sederhana bukan berarti menghilangkan batasan data, dan mengakui pengecualian di lapangan justru meningkatkan kredibilitas.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Public character, target audiens UMKM, dan TAIDA map terstruktur jelas |
+| Objective & State | 4 | Objective kontribusi terbuka tercapai tanpa melanggar batas privasi mitra |
+| Repertoire, Language & AI | 4 | Bahasa publik sederhana, jujur terhadap batas sampel, dan AI dipakai untuk cek *context collapse* |
+| Response & Adaptation | 4 | Kritik audiens soal kondisi lumpur ekstrem langsung direspons dengan koreksi eksplisit pada artefak |
+| Agreement, Action & Relationship | 4 | Persetujuan anonimisasi mitra dijaga dan koreksi publik dipublikasikan secara bertanggung jawab |
+
+**Total: 20/20 — Sangat Kompeten.**
 
 {{< include ../includes/evidence-template.md >}}
