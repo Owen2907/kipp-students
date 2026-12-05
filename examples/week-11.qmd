@@ -56,4 +56,3 @@ AI digunakan sebelum rapat untuk membuat daftar kemungkinan option. Opsi final l
 | Agreement, Action & Relationship | 4 | Agreement, dissent, threshold, dan repair tercatat |
 
 **Total: 19/20 — Lanjut.**
-
