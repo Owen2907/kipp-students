@@ -1,0 +1,105 @@
+---
+title: "Memilih Solusi dengan Decision Matrix Berbobot"
+subtitle: "S-P02 – Tim 12, Tema 06 AI for Academic Problem Solving"
+author: "Owen Reyhan Martua Pasaribu"
+date: "2026-12-06"
+lang: id
+format: revealjs
+---
+
+## Tenggat menumpuk, solusi mana? {.smaller}
+
+```{mermaid}
+flowchart LR
+  A["Empat tenggat dalam satu minggu"] --> B["Banyak ide solusi"]
+  B --> C["Pilih yang pertama terpikir"]
+  B --> D["Minta AI memilihkan"]
+  B --> E["Pilih dengan decision matrix"]
+  E --> F["Keputusan beralasan dan bisa dicek"]
+```
+
+- Dilema: bukan kurang ide, tetapi cara memilih
+- Target: mahasiswa S1 tingkat 1–2
+- Hasil: matriks berbobot, uji sensitivitas, tabel risiko
+
+::: {.notes}
+Bayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Biasanya ide solusi sudah ada: membuat peta beban kerja, kontrak kelompok, pengingat otomatis, atau meminta perpanjangan tenggat. Masalahnya ada di cara memilih. Ada dua jalan pintas yang sering dipakai. Pertama, memilih ide yang pertama terpikir. Kedua, mengetik "pilihkan saja" ke chatbot. Dua-duanya cepat, tetapi alasannya tidak terlihat dan tidak bisa dicek. Artefak saya, S-P02, menawarkan jalan ketiga, yaitu decision matrix berbobot. Sasarannya mahasiswa tingkat satu dan dua. Setelah praktik sekitar enam puluh menit, mereka punya tiga hal untuk masalahnya sendiri: tabel skor berbobot, uji sensitivitas, dan tabel risiko. Dengan tiga hal itu, keputusan mereka punya alasan yang bisa ditunjukkan dan diperiksa orang lain, bukan sekadar perasaan atau jawaban mesin.
+:::
+
+## Akar masalah dan risiko AI {.smaller}
+
+```{mermaid}
+flowchart TD
+  A["Masalah: tenggat menumpuk"] --> B["AI sembarangan"]
+  A --> C["Triune Intelligence"]
+  B --> D["Bobot diatur setelah lihat skor"]
+  B --> E["Pilihan dikunci tanpa uji"]
+  C --> F["Bobot disetujui pengguna dulu"]
+  C --> G["Angka dicek ulang manusia"]
+```
+
+- Tenggat dosen adalah kendala, bukan akar penyebab
+- Bobot setelah skor membuat pilihan favorit menang
+- U03: pilihan dikunci tanpa uji sensitivitas
+
+::: {.notes}
+Kenapa cara biasa tidak cukup? Pertama, tenggat dari dosen adalah kendala, bukan akar penyebab. Meminta perpanjangan hanya menggeser masalah ke minggu berikutnya. Akar penyebabnya, menurut analisis Tim 11, adalah perkiraan jam yang terlalu optimis, tenggat yang tidak pernah dilihat bersama, dan tidak adanya tenggat internal dalam tugas kelompok. Kedua, kalau bobot kriteria ditentukan setelah melihat skor, kita bisa tanpa sadar mengatur angka supaya pilihan favorit menang. Ketiga, AI bisa membuat tabel dan menghitung total dengan cepat, tetapi itu belum berarti diuji. Contoh nyata dari uji Tim 12: pengguna U03 mengunci pilihannya dengan selisih hanya nol koma dua puluh, dan ringkasan sesinya tidak memuat uji sensitivitas sama sekali. Jadi yang kita butuhkan adalah cara memakai AI dengan aturan: bobot disetujui pengguna lebih dulu, dan setiap angka dicek ulang oleh manusia.
+:::
+
+## S-P02: sepuluh langkah di spreadsheet {.smaller}
+
+```{mermaid}
+flowchart LR
+  A["Alternatif dan kriteria"] --> B["Bobot disetujui dulu"]
+  B --> C["Skor 1-5 dengan rubrik"]
+  C --> D["Total SUMPRODUCT"]
+  D --> E["Sensitivitas dan simulasi"]
+  E --> F["Risiko dan keputusan"]
+```
+
+- Bobot berjumlah 1, disetujui sebelum skor
+- Rubrik patokan membuat skor bisa dijelaskan
+- Sensitivitas ±0,10 dengan normalisasi menguji kestabilan pilihan
+- Selisih tipis: putuskan dengan alasan kualitatif
+
+::: {.notes}
+Begini cara kerja S-P02. Ada sepuluh langkah, dan setiap langkah punya hasil yang diharapkan. Mulai dari menulis alternatif dan kriteria. Lalu bobot ditetapkan, jumlahnya harus satu, dan disetujui sebelum skor diisi. Skor satu sampai lima diberikan memakai rubrik patokan, supaya setiap angka bisa dijelaskan. Total dihitung dengan rumus SUMPRODUCT. Setelah itu bagian terpentingnya: uji sensitivitas. Satu bobot dinaikkan atau diturunkan nol koma sepuluh, lalu semua bobot dibagi jumlah barunya. Pada kasus ilustrasi C-P01, alternatif A tetap juara di kesepuluh variasi, jadi pilihannya stabil. Tetapi B dan C selisihnya tipis dan bergantian di peringkat dua. Artinya skor tidak bisa membedakan keduanya, sehingga keputusan memakai alasan kualitatif. B dipilih karena satu-satunya yang menyasar masalah tugas kelompok. Langkah terakhir adalah tabel risiko dan paragraf keputusan.
+:::
+
+## Bukti, batasan, dan etika AI {.smaller}
+
+```{mermaid}
+flowchart TD
+  A["Bukti"] --> B["Tim 01 jalankan ulang langkah 3-8: cocok"]
+  A --> C["Hitung ulang U04: selisih terkecil 0,06"]
+  A --> D["Uji langsung U06: BUTUH DATA"]
+  E["Batasan dan etika"] --> F["Contoh dari kasus ilustrasi"]
+  E --> G["AI tidak memilihkan solusi"]
+```
+
+- Reviewer Tim 01 menjalankan ulang langkah 3–8: hasil cocok
+- Normalisasi S-P02 menemukan selisih 0,06 pada data U04
+- Uji U06: [BUTUH DATA/REFERENSI]; contoh dari kasus ilustrasi
+- AI menawarkan bobot; keputusan tetap milik mahasiswa
+
+::: {.notes}
+Apa buktinya? Pertama, reviewer dari Tim 01 menjalankan ulang langkah tiga sampai delapan di spreadsheet, dan semua totalnya cocok dengan file. Kedua, Tim 12 menghitung ulang data pengguna U04 memakai prosedur normalisasi S-P02. Pilihan U04 tetap di peringkat satu, tetapi selisihnya dengan alternatif kedua turun ke nol koma nol enam ketika bobot Ringan atau Aman dikurangi. Selisih sekecil itu tidak terlihat dengan cara yang dipakai di sesi aslinya. Ketiga, uji langsung S-P02 oleh pengguna di luar tim, kode U06, belum ada datanya, jadi saya tandai butuh data. Batasannya juga perlu jujur: angka contoh berasal dari kasus ilustrasi, bukan data lapangan, dan matriks tidak menggantikan nilai yang sulit diukur seperti tidur cukup. Soal etika, aturannya tegas. AI boleh menawarkan bobot awal dan membantu menghitung, tetapi tidak memilihkan solusi. Keputusannya tetap milik mahasiswa.
+:::
+
+## Mulai dalam 15 menit {.smaller}
+
+```{mermaid}
+flowchart LR
+  A["Buka spreadsheet"] --> B["Coba tiga alternatif"]
+  B --> C["Verifikasi dengan sensitivitas"]
+  C --> D["Umpan balik lewat Issue"]
+```
+
+- Tulis tiga alternatif, kriteria, dan bobot berjumlah satu
+- Isi skor, hitung total dengan SUMPRODUCT
+- Turunkan satu bobot 0,10, cek peringkat berubah
+- Coba S-P02, kirim masukan lewat Issue
+
+::: {.notes}
+Bagaimana memulainya? Cukup lima belas menit. Buka Google Sheets atau LibreOffice Calc, lalu tulis tiga alternatif untuk masalah kalian sendiri, termasuk satu yang sederhana. Tulis tiga sampai lima kriteria dengan bobot yang jumlahnya satu, dan catat bahwa bobot itu disepakati sebelum memberi skor. Isi skor satu sampai lima, lalu hitung total dengan rumus SUMPRODUCT. Setelah itu, coba turunkan satu bobot sebesar nol koma sepuluh, bagi semua bobot dengan jumlah barunya, dan lihat apakah peringkat berubah. Kalau tidak berubah, pilihan kalian stabil. Kalau berubah, berarti perlu alasan tambahan. Terakhir, tulis tiga kalimat keputusan. Tutorial lengkapnya ada di S-P02, di PR nomor dua puluh delapan. Saya mengajak teman-teman mencobanya untuk masalah sendiri dan mengirim masukan lewat Issue di repositori kelas, supaya tutorial ini terus diperbaiki dari pengalaman pengguna nyata. Terima kasih.
+:::

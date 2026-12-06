@@ -1,0 +1,80 @@
+---
+title: "Memilih Solusi dengan Decision Matrix Berbobot"
+subtitle: "Tutorial S-P02 untuk mahasiswa yang menghadapi tumpukan tenggat, tanpa menyerahkan keputusan kepada AI"
+author: "Owen Reyhan Martua Pasaribu (Tim 12, peran Skill)"
+date: "2026-12-06"
+lang: id
+format:
+  html:
+    toc: false
+---
+
+## Abstrak
+
+Mahasiswa yang menghadapi beberapa tenggat tugas besar di minggu yang sama sering langsung memakai solusi pertama yang terpikir, atau meminta chatbot memilihkan. Kedua cara itu melewatkan pertanyaan penting: solusi mana yang benar-benar menyasar akar penyebab, dan seberapa yakin kita dengan pilihan itu. S-P02 adalah tutorial praktik sekitar 60 menit di spreadsheet gratis yang memandu mahasiswa menyusun decision matrix berbobot, menguji sensitivitas bobot sebesar ±0,10 dengan normalisasi, menjalankan simulasi what-if, dan menyusun tabel risiko. Prinsip utamanya adalah bobot ditetapkan dan disetujui sebelum skor diberikan, dan keputusan tetap di tangan mahasiswa. Contoh kerja memakai kasus ilustrasi dari C-P01 Tim 11. Uji paket tema oleh dua pengguna di luar tim menunjukkan bahwa uji sensitivitas sering terlewat ketika keputusan dibantu AI. Reviewer dari tim lain sudah menjalankan ulang langkah perhitungannya dengan hasil yang sama, sedangkan uji oleh pengguna sasaran di luar tim belum dilakukan. Tulisan ini menjelaskan cara kerja, bukti, batasan, dan cara memulainya.
+
+**Kata kunci:** decision matrix, analisis sensitivitas, pengambilan keputusan, manajemen tenggat, integritas AI
+
+## Pendahuluan (Attention dan Target)
+
+Bayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Ada beberapa pilihan: membuat peta beban kerja semester, membuat kontrak kerja kelompok, memasang pengingat otomatis, atau meminta perpanjangan tenggat. Dilemanya bukan kekurangan ide, tetapi cara memilih di antara ide-ide itu secara jujur. Godaan yang sering muncul ada dua: memilih yang paling cepat terpikir, atau mengetik "pilihkan saja" ke chatbot.
+
+Target tulisan ini adalah mahasiswa S1 tingkat 1–2. Setelah mengikuti S-P02, mahasiswa diharapkan mampu (1) menyusun decision matrix berbobot dengan bobot yang disetujui sebelum skor, (2) menjalankan uji sensitivitas dan simulasi untuk melihat apakah pilihannya stabil, dan (3) menulis keputusan beserta alasan kualitatif ketika skor tidak bisa membedakan dua alternatif.
+
+## Konteks masalah (Interest)
+
+Cara biasa tidak cukup karena tiga alasan. Pertama, tenggat dari pengampu adalah kendala, bukan akar penyebab. Alternatif seperti meminta perpanjangan (alternatif D pada kasus C-P01) hanya menyasar kendala, sehingga masalah yang sama bisa muncul lagi di minggu berikutnya. Kedua, ketika bobot kriteria ditentukan setelah melihat skor, kita bisa tanpa sadar mengatur angka agar pilihan favorit menang. Ketiga, chatbot dapat menyusun tabel dan menghitung total dengan cepat, tetapi hasil itu belum tentu diuji. Pada uji paket tema Tim 12, pengguna U03 mengunci pilihannya dengan selisih skor 0,20 dari alternatif kedua, padahal ringkasan sesi tidak memuat uji sensitivitas. Pengguna yang sama juga melaporkan sulit membedakan skor 3 dan 4 pada kriteria "dampak pada akar penyebab", sehingga sebagian skor ditebak.
+
+Metode decision matrix berbobot dan analisis sensitivitas sudah lama dipakai dalam analisis keputusan multikriteria (Belton & Stewart, 2002), dan cara memberi bobot sederhana lalu menjumlahkan skor berbobot dibahas oleh Edwards dan Barron (1994). Yang belum tersedia bagi mahasiswa adalah prosedur langkah demi langkah di spreadsheet yang terhubung langsung dengan akar penyebab masalah mereka sendiri.
+
+## Artefak sebagai solusi (Desire)
+
+**Cara kerja.** S-P02 berisi sepuluh langkah, masing-masing dengan "hasil yang diharapkan": daftar alternatif, kriteria, bobot berjumlah 1 yang disetujui sebelum skor, rubrik patokan skor 1–5 per kriteria, pemberian skor, total dengan rumus `SUMPRODUCT`, uji sensitivitas ±0,10 dengan normalisasi, simulasi what-if dan titik impas bobot, tabel risiko yang mengikuti prinsip identifikasi, analisis, dan penanganan risiko (International Organization for Standardization, 2018), serta paragraf keputusan. Rubrik patokan di langkah 4 menjawab kesulitan yang dilaporkan U03, karena setiap skor punya arti tertulis.
+
+**Manfaat realistis.** Pada contoh kasus ilustrasi C-P01, alternatif A (peta beban kerja semester dan cek mingguan 15 menit) memperoleh total 4,30 dan tetap di peringkat 1 pada kesepuluh variasi sensitivitas. Alternatif B (3,75) dan C (3,80) bergantian di peringkat 2, sehingga skor tidak bisa membedakan keduanya. Di titik itu S-P02 mengarahkan pengguna ke alasan kualitatif: B satu-satunya alternatif yang menyasar tidak adanya tenggat internal dalam tugas kelompok. Simulasi what-if juga memperlihatkan bahwa jika skor Dampak A turun dari 5 ke 3, A turun ke peringkat 3. Artinya, keputusan memilih A bergantung pada satu keyakinan yang perlu diperiksa setelah bertindak. Manfaatnya bukan jawaban yang pasti benar, tetapi keputusan yang alasannya terlihat dan bisa diuji.
+
+**Bukti uji.** Semua angka contoh di S-P02 sudah dihitung ulang dan cocok dengan C-P01. Reviewer dari Tim 01 juga menjalankan ulang langkah 3–8 di spreadsheet memakai rumus di tutorial, dan hasilnya sama: total 4,30 / 3,80 / 3,75 / 2,20, A tetap peringkat 1 pada kesepuluh variasi sensitivitas, dan titik impas bobot Dampak 0,22. Tim 12 juga menghitung ulang data pengguna U04 dengan prosedur normalisasi S-P02. Hasilnya, pilihan U04 tetap di peringkat 1 pada kesepuluh variasi, tetapi selisihnya dengan alternatif kedua turun ke 0,06 ketika bobot Ringan atau Aman dikurangi 0,10. Selisih sekecil ini tidak terlihat dari cara yang dipakai dalam sesi U04, yang hanya menggeser dua pasangan kriteria. Uji langsung S-P02 oleh pengguna di luar tim (U06) belum dilakukan: [BUTUH DATA/REFERENSI].
+
+**Batasan dan etika AI.** Skor dan bobot pada contoh adalah penilaian untuk satu kasus ilustrasi, bukan data lapangan, sehingga tidak bisa dipakai langsung untuk masalah orang lain. Decision matrix juga tidak menggantikan pertimbangan nilai yang sulit diukur, seperti tidur cukup dan relasi kelompok; karena itu kriteria "Aman" dan alasan kualitatif tetap dipakai. Draf S-P02 disusun dengan bantuan AI, tetapi setiap angka dihitung ulang oleh manusia. Prinsip etikanya tegas: AI boleh menawarkan bobot awal dan membantu menghitung, tetapi tidak memilihkan solusi. Keputusan, termasuk apakah akan meminta perpanjangan kepada pengampu, adalah hak mahasiswa sendiri.
+
+## Memulai (Action)
+
+Dalam 15–30 menit, mahasiswa dapat:
+
+1. Membuka Google Sheets atau LibreOffice Calc, lalu menulis tiga alternatif untuk masalahnya sendiri, termasuk satu yang sederhana (5 menit).
+2. Menulis 3–5 kriteria dan bobotnya, memastikan `=SUM(B2:F2)` bernilai 1, lalu mencatat bahwa bobot disetujui sebelum skor (5 menit).
+3. Mengisi skor 1–5 memakai rubrik patokan, lalu menghitung total dengan `=SUMPRODUCT(B$2:F$2;B3:F3)` (5–10 menit).
+4. Menurunkan satu bobot sebesar 0,10, membagi semua bobot dengan jumlah barunya, lalu melihat apakah peringkat berubah (5–10 menit).
+5. Menulis tiga kalimat keputusan, dengan alasan kualitatif bila selisih skor kecil.
+
+Tutorial lengkapnya ada di S-P02 (`topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd`, PR #28). Masukan dan hasil uji dari pengguna lain dapat dikirim lewat Issue di repositori kelas.
+
+## Penutup dan refleksi integritas AI
+
+S-P02 tidak menjanjikan keputusan yang selalu benar. Sejalan dengan gagasan satisficing, yaitu memilih alternatif yang cukup baik dan bukan selalu yang optimal (Simon, 1956), tujuannya adalah keputusan yang cukup baik dengan alasan yang terbuka. Yang ditawarkan adalah cara memilih yang terbuka: bobot ditetapkan lebih dulu, angka bisa dicek ulang, kerapuhan pilihan terlihat lewat uji sensitivitas, dan keputusan akhir tetap milik pengguna. Dari sisi integritas, pelajaran terpenting dalam pengerjaan artefak ini adalah bahwa keluaran AI yang tampak rapi tetap bisa kontradiktif. Contohnya, draf awal rubrik skor Dampak bertentangan dengan skor yang diberikan untuk alternatif D. Ketidakcocokan itu baru ditemukan saat pemeriksaan konsistensi tim, lalu diperbaiki. Review dari Tim 01 kemudian menemukan dua catatan yang belum dicocokkan dengan C-P01; keduanya juga sudah diperbaiki. Karena itu setiap angka dan klaim dalam artefak dan tulisan ini diperiksa ulang oleh manusia sebelum dipublikasikan.
+
+## Daftar pustaka
+
+Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+
+Edwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. *Organizational Behavior and Human Decision Processes, 60*(3), 306–325. https://doi.org/10.1006/obhd.1994.1087
+
+International Organization for Standardization. (2018). *ISO 31000:2018 Risk management – Guidelines*. https://www.iso.org/standard/65694.html
+
+Simon, H. A. (1956). Rational choice and the structure of the environment. *Psychological Review, 63*(2), 129–138. https://doi.org/10.1037/h0042769
+
+## Catatan atribusi AI
+
+- **Peran AI:** membantu menyusun draf kerangka dan kalimat tulisan ini dari isi artefak S-P02 dan catatan uji Tim 12.
+- **Pemeriksaan manusia:** Owen Reyhan Martua Pasaribu mencocokkan setiap angka dengan S-P02, C-P01, review Tim 01 di PR #28, dan showcase Tim 12 (bagian uji U03–U04), serta membuka setiap tautan referensi.
+- **Batasan:** angka contoh berasal dari kasus ilustrasi C-P01, bukan data lapangan. Hasil uji U06 belum tersedia.
+
+## Tabel pemetaan TAIDA
+
+| Unsur TAIDA | Bagian tulisan | Isi utama |
+|---|---|---|
+| Attention | Pendahuluan | Dilema memilih di antara empat alternatif saat tenggat menumpuk |
+| Target | Pendahuluan | Mahasiswa S1 tingkat 1–2; tiga kemampuan yang bisa diperiksa |
+| Interest | Konteks masalah | Kendala vs akar penyebab; bobot setelah skor; uji sensitivitas terlewat (U03) |
+| Desire | Artefak sebagai solusi | Sepuluh langkah S-P02, contoh A–D, pengecekan ulang Tim 01, hitung ulang U04, batasan dan etika AI |
+| Action | Memulai | Lima langkah 15–30 menit di spreadsheet, tautan ke S-P02 dan Issue |
