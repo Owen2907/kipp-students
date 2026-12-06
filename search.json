@@ -2172,6 +2172,41 @@
     "text": "Tindak lanjut dan batas bukti\nTindak lanjut 24 jam ke depan: 1. Menghubungi tim olah data untuk kepastian update angka. 2. Memantau pembuatan kerangka slide visual oleh Cyntia. 3. Melakukan finalisasi dan penggabungan dokumen sebelum deadline H-24."
   },
   {
+    "objectID": "portfolio/UAS/slide-s-p02.html#tenggat-menumpuk-solusi-mana",
+    "href": "portfolio/UAS/slide-s-p02.html#tenggat-menumpuk-solusi-mana",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Tenggat menumpuk, solusi mana?",
+    "text": "Tenggat menumpuk, solusi mana?\n\n\n\n\n\n\n\n\n\n\n\n\nDilema: bukan kurang ide, tetapi cara memilih\nTarget: mahasiswa S1 tingkat 1–2\nHasil: matriks berbobot, uji sensitivitas, tabel risiko\n\n\nBayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Biasanya ide solusi sudah ada: membuat peta beban kerja, kontrak kelompok, pengingat otomatis, atau meminta perpanjangan tenggat. Masalahnya ada di cara memilih. Ada dua jalan pintas yang sering dipakai. Pertama, memilih ide yang pertama terpikir. Kedua, mengetik “pilihkan saja” ke chatbot. Dua-duanya cepat, tetapi alasannya tidak terlihat dan tidak bisa dicek. Artefak saya, S-P02, menawarkan jalan ketiga, yaitu decision matrix berbobot. Sasarannya mahasiswa tingkat satu dan dua. Setelah praktik sekitar enam puluh menit, mereka punya tiga hal untuk masalahnya sendiri: tabel skor berbobot, uji sensitivitas, dan tabel risiko. Dengan tiga hal itu, keputusan mereka punya alasan yang bisa ditunjukkan dan diperiksa orang lain, bukan sekadar perasaan atau jawaban mesin."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-s-p02.html#akar-masalah-dan-risiko-ai",
+    "href": "portfolio/UAS/slide-s-p02.html#akar-masalah-dan-risiko-ai",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Akar masalah dan risiko AI",
+    "text": "Akar masalah dan risiko AI\n\n\n\n\n\n\n\n\n\n\n\n\nTenggat dosen adalah kendala, bukan akar penyebab\nBobot setelah skor membuat pilihan favorit menang\nU03: pilihan dikunci tanpa uji sensitivitas\n\n\nKenapa cara biasa tidak cukup? Pertama, tenggat dari dosen adalah kendala, bukan akar penyebab. Meminta perpanjangan hanya menggeser masalah ke minggu berikutnya. Akar penyebabnya, menurut analisis Tim 11, adalah perkiraan jam yang terlalu optimis, tenggat yang tidak pernah dilihat bersama, dan tidak adanya tenggat internal dalam tugas kelompok. Kedua, kalau bobot kriteria ditentukan setelah melihat skor, kita bisa tanpa sadar mengatur angka supaya pilihan favorit menang. Ketiga, AI bisa membuat tabel dan menghitung total dengan cepat, tetapi itu belum berarti diuji. Contoh nyata dari uji Tim 12: pengguna U03 mengunci pilihannya dengan selisih hanya nol koma dua puluh, dan ringkasan sesinya tidak memuat uji sensitivitas sama sekali. Jadi yang kita butuhkan adalah cara memakai AI dengan aturan: bobot disetujui pengguna lebih dulu, dan setiap angka dicek ulang oleh manusia."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-s-p02.html#s-p02-sepuluh-langkah-di-spreadsheet",
+    "href": "portfolio/UAS/slide-s-p02.html#s-p02-sepuluh-langkah-di-spreadsheet",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "S-P02: sepuluh langkah di spreadsheet",
+    "text": "S-P02: sepuluh langkah di spreadsheet\n\n\n\n\n\n\n\n\n\n\n\n\nBobot berjumlah 1, disetujui sebelum skor\nRubrik patokan membuat skor bisa dijelaskan\nSensitivitas ±0,10 dengan normalisasi menguji kestabilan pilihan\nSelisih tipis: putuskan dengan alasan kualitatif\n\n\nBegini cara kerja S-P02. Ada sepuluh langkah, dan setiap langkah punya hasil yang diharapkan. Mulai dari menulis alternatif dan kriteria. Lalu bobot ditetapkan, jumlahnya harus satu, dan disetujui sebelum skor diisi. Skor satu sampai lima diberikan memakai rubrik patokan, supaya setiap angka bisa dijelaskan. Total dihitung dengan rumus SUMPRODUCT. Setelah itu bagian terpentingnya: uji sensitivitas. Satu bobot dinaikkan atau diturunkan nol koma sepuluh, lalu semua bobot dibagi jumlah barunya. Pada kasus ilustrasi C-P01, alternatif A tetap juara di kesepuluh variasi, jadi pilihannya stabil. Tetapi B dan C selisihnya tipis dan bergantian di peringkat dua. Artinya skor tidak bisa membedakan keduanya, sehingga keputusan memakai alasan kualitatif. B dipilih karena satu-satunya yang menyasar masalah tugas kelompok. Langkah terakhir adalah tabel risiko dan paragraf keputusan."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-s-p02.html#bukti-batasan-dan-etika-ai",
+    "href": "portfolio/UAS/slide-s-p02.html#bukti-batasan-dan-etika-ai",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Bukti, batasan, dan etika AI",
+    "text": "Bukti, batasan, dan etika AI\n\n\n\n\n\n\n\n\n\n\n\n\nReviewer Tim 01 menjalankan ulang langkah 3–8: hasil cocok\nNormalisasi S-P02 menemukan selisih 0,06 pada data U04\nUji U06: [BUTUH DATA/REFERENSI]; contoh dari kasus ilustrasi\nAI menawarkan bobot; keputusan tetap milik mahasiswa\n\n\nApa buktinya? Pertama, reviewer dari Tim 01 menjalankan ulang langkah tiga sampai delapan di spreadsheet, dan semua totalnya cocok dengan file. Kedua, Tim 12 menghitung ulang data pengguna U04 memakai prosedur normalisasi S-P02. Pilihan U04 tetap di peringkat satu, tetapi selisihnya dengan alternatif kedua turun ke nol koma nol enam ketika bobot Ringan atau Aman dikurangi. Selisih sekecil itu tidak terlihat dengan cara yang dipakai di sesi aslinya. Ketiga, uji langsung S-P02 oleh pengguna di luar tim, kode U06, belum ada datanya, jadi saya tandai butuh data. Batasannya juga perlu jujur: angka contoh berasal dari kasus ilustrasi, bukan data lapangan, dan matriks tidak menggantikan nilai yang sulit diukur seperti tidur cukup. Soal etika, aturannya tegas. AI boleh menawarkan bobot awal dan membantu menghitung, tetapi tidak memilihkan solusi. Keputusannya tetap milik mahasiswa."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-s-p02.html#mulai-dalam-15-menit",
+    "href": "portfolio/UAS/slide-s-p02.html#mulai-dalam-15-menit",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Mulai dalam 15 menit",
+    "text": "Mulai dalam 15 menit\n\n\n\n\n\n\n\n\n\n\n\n\nTulis tiga alternatif, kriteria, dan bobot berjumlah satu\nIsi skor, hitung total dengan SUMPRODUCT\nTurunkan satu bobot 0,10, cek peringkat berubah\nCoba S-P02, kirim masukan lewat Issue\n\n\nBagaimana memulainya? Cukup lima belas menit. Buka Google Sheets atau LibreOffice Calc, lalu tulis tiga alternatif untuk masalah kalian sendiri, termasuk satu yang sederhana. Tulis tiga sampai lima kriteria dengan bobot yang jumlahnya satu, dan catat bahwa bobot itu disepakati sebelum memberi skor. Isi skor satu sampai lima, lalu hitung total dengan rumus SUMPRODUCT. Setelah itu, coba turunkan satu bobot sebesar nol koma sepuluh, bagi semua bobot dengan jumlah barunya, dan lihat apakah peringkat berubah. Kalau tidak berubah, pilihan kalian stabil. Kalau berubah, berarti perlu alasan tambahan. Terakhir, tulis tiga kalimat keputusan. Tutorial lengkapnya ada di S-P02, di PR nomor dua puluh delapan. Saya mengajak teman-teman mencobanya untuk masalah sendiri dan mengirim masukan lewat Issue di repositori kelas, supaya tutorial ini terus diperbaiki dari pengalaman pengguna nyata. Terima kasih."
+  },
+  {
     "objectID": "portfolio/UAS/index.html",
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — [Judul Proyek Tim]",
@@ -7238,6 +7273,76 @@
     "title": "14 — Register Bukti dan Deklarasi AI",
     "section": "Sumber, izin, dan keaslian",
     "text": "Sumber, izin, dan keaslian\n\n\n\n\n\n\n\n\n\nSumber/alat/karya pihak lain\nBagian yang dipakai\nAtribusi/izin/lisensi\nAdaptasi dan verifikasi\n\n\n\n\n[Isi atau tidak ada]\n[Isi]\n[Isi]\n[Isi]\n\n\n\nRekaman dan kutipan: [Isi cara memperoleh izin, penyamaran, akses, dan batas pemakaian].\nPernyataan keaslian tim: [Isi konfirmasi tiap anggota bahwa kontribusi dan mode bukti dilaporkan sesuai kenyataan; tandai bagian yang masih belum terverifikasi]."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html",
+    "href": "portfolio/UAS/paper-taida-s-p02.html",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "",
+    "text": "Mahasiswa yang menghadapi beberapa tenggat tugas besar di minggu yang sama sering langsung memakai solusi pertama yang terpikir, atau meminta chatbot memilihkan. Kedua cara itu melewatkan pertanyaan penting: solusi mana yang benar-benar menyasar akar penyebab, dan seberapa yakin kita dengan pilihan itu. S-P02 adalah tutorial praktik sekitar 60 menit di spreadsheet gratis yang memandu mahasiswa menyusun decision matrix berbobot, menguji sensitivitas bobot sebesar ±0,10 dengan normalisasi, menjalankan simulasi what-if, dan menyusun tabel risiko. Prinsip utamanya adalah bobot ditetapkan dan disetujui sebelum skor diberikan, dan keputusan tetap di tangan mahasiswa. Contoh kerja memakai kasus ilustrasi dari C-P01 Tim 11. Uji paket tema oleh dua pengguna di luar tim menunjukkan bahwa uji sensitivitas sering terlewat ketika keputusan dibantu AI. Reviewer dari tim lain sudah menjalankan ulang langkah perhitungannya dengan hasil yang sama, sedangkan uji oleh pengguna sasaran di luar tim belum dilakukan. Tulisan ini menjelaskan cara kerja, bukti, batasan, dan cara memulainya.\nKata kunci: decision matrix, analisis sensitivitas, pengambilan keputusan, manajemen tenggat, integritas AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#abstrak",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#abstrak",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "",
+    "text": "Mahasiswa yang menghadapi beberapa tenggat tugas besar di minggu yang sama sering langsung memakai solusi pertama yang terpikir, atau meminta chatbot memilihkan. Kedua cara itu melewatkan pertanyaan penting: solusi mana yang benar-benar menyasar akar penyebab, dan seberapa yakin kita dengan pilihan itu. S-P02 adalah tutorial praktik sekitar 60 menit di spreadsheet gratis yang memandu mahasiswa menyusun decision matrix berbobot, menguji sensitivitas bobot sebesar ±0,10 dengan normalisasi, menjalankan simulasi what-if, dan menyusun tabel risiko. Prinsip utamanya adalah bobot ditetapkan dan disetujui sebelum skor diberikan, dan keputusan tetap di tangan mahasiswa. Contoh kerja memakai kasus ilustrasi dari C-P01 Tim 11. Uji paket tema oleh dua pengguna di luar tim menunjukkan bahwa uji sensitivitas sering terlewat ketika keputusan dibantu AI. Reviewer dari tim lain sudah menjalankan ulang langkah perhitungannya dengan hasil yang sama, sedangkan uji oleh pengguna sasaran di luar tim belum dilakukan. Tulisan ini menjelaskan cara kerja, bukti, batasan, dan cara memulainya.\nKata kunci: decision matrix, analisis sensitivitas, pengambilan keputusan, manajemen tenggat, integritas AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#pendahuluan-attention-dan-target",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#pendahuluan-attention-dan-target",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Pendahuluan (Attention dan Target)",
+    "text": "Pendahuluan (Attention dan Target)\nBayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Ada beberapa pilihan: membuat peta beban kerja semester, membuat kontrak kerja kelompok, memasang pengingat otomatis, atau meminta perpanjangan tenggat. Dilemanya bukan kekurangan ide, tetapi cara memilih di antara ide-ide itu secara jujur. Godaan yang sering muncul ada dua: memilih yang paling cepat terpikir, atau mengetik “pilihkan saja” ke chatbot.\nTarget tulisan ini adalah mahasiswa S1 tingkat 1–2. Setelah mengikuti S-P02, mahasiswa diharapkan mampu (1) menyusun decision matrix berbobot dengan bobot yang disetujui sebelum skor, (2) menjalankan uji sensitivitas dan simulasi untuk melihat apakah pilihannya stabil, dan (3) menulis keputusan beserta alasan kualitatif ketika skor tidak bisa membedakan dua alternatif."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#konteks-masalah-interest",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#konteks-masalah-interest",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Konteks masalah (Interest)",
+    "text": "Konteks masalah (Interest)\nCara biasa tidak cukup karena tiga alasan. Pertama, tenggat dari pengampu adalah kendala, bukan akar penyebab. Alternatif seperti meminta perpanjangan (alternatif D pada kasus C-P01) hanya menyasar kendala, sehingga masalah yang sama bisa muncul lagi di minggu berikutnya. Kedua, ketika bobot kriteria ditentukan setelah melihat skor, kita bisa tanpa sadar mengatur angka agar pilihan favorit menang. Ketiga, chatbot dapat menyusun tabel dan menghitung total dengan cepat, tetapi hasil itu belum tentu diuji. Pada uji paket tema Tim 12, pengguna U03 mengunci pilihannya dengan selisih skor 0,20 dari alternatif kedua, padahal ringkasan sesi tidak memuat uji sensitivitas. Pengguna yang sama juga melaporkan sulit membedakan skor 3 dan 4 pada kriteria “dampak pada akar penyebab”, sehingga sebagian skor ditebak.\nMetode decision matrix berbobot dan analisis sensitivitas sudah lama dipakai dalam analisis keputusan multikriteria (Belton & Stewart, 2002), dan cara memberi bobot sederhana lalu menjumlahkan skor berbobot dibahas oleh Edwards dan Barron (1994). Yang belum tersedia bagi mahasiswa adalah prosedur langkah demi langkah di spreadsheet yang terhubung langsung dengan akar penyebab masalah mereka sendiri."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#artefak-sebagai-solusi-desire",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#artefak-sebagai-solusi-desire",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Artefak sebagai solusi (Desire)",
+    "text": "Artefak sebagai solusi (Desire)\nCara kerja. S-P02 berisi sepuluh langkah, masing-masing dengan “hasil yang diharapkan”: daftar alternatif, kriteria, bobot berjumlah 1 yang disetujui sebelum skor, rubrik patokan skor 1–5 per kriteria, pemberian skor, total dengan rumus SUMPRODUCT, uji sensitivitas ±0,10 dengan normalisasi, simulasi what-if dan titik impas bobot, tabel risiko yang mengikuti prinsip identifikasi, analisis, dan penanganan risiko (International Organization for Standardization, 2018), serta paragraf keputusan. Rubrik patokan di langkah 4 menjawab kesulitan yang dilaporkan U03, karena setiap skor punya arti tertulis.\nManfaat realistis. Pada contoh kasus ilustrasi C-P01, alternatif A (peta beban kerja semester dan cek mingguan 15 menit) memperoleh total 4,30 dan tetap di peringkat 1 pada kesepuluh variasi sensitivitas. Alternatif B (3,75) dan C (3,80) bergantian di peringkat 2, sehingga skor tidak bisa membedakan keduanya. Di titik itu S-P02 mengarahkan pengguna ke alasan kualitatif: B satu-satunya alternatif yang menyasar tidak adanya tenggat internal dalam tugas kelompok. Simulasi what-if juga memperlihatkan bahwa jika skor Dampak A turun dari 5 ke 3, A turun ke peringkat 3. Artinya, keputusan memilih A bergantung pada satu keyakinan yang perlu diperiksa setelah bertindak. Manfaatnya bukan jawaban yang pasti benar, tetapi keputusan yang alasannya terlihat dan bisa diuji.\nBukti uji. Semua angka contoh di S-P02 sudah dihitung ulang dan cocok dengan C-P01. Reviewer dari Tim 01 juga menjalankan ulang langkah 3–8 di spreadsheet memakai rumus di tutorial, dan hasilnya sama: total 4,30 / 3,80 / 3,75 / 2,20, A tetap peringkat 1 pada kesepuluh variasi sensitivitas, dan titik impas bobot Dampak 0,22. Tim 12 juga menghitung ulang data pengguna U04 dengan prosedur normalisasi S-P02. Hasilnya, pilihan U04 tetap di peringkat 1 pada kesepuluh variasi, tetapi selisihnya dengan alternatif kedua turun ke 0,06 ketika bobot Ringan atau Aman dikurangi 0,10. Selisih sekecil ini tidak terlihat dari cara yang dipakai dalam sesi U04, yang hanya menggeser dua pasangan kriteria. Uji langsung S-P02 oleh pengguna di luar tim (U06) belum dilakukan: [BUTUH DATA/REFERENSI].\nBatasan dan etika AI. Skor dan bobot pada contoh adalah penilaian untuk satu kasus ilustrasi, bukan data lapangan, sehingga tidak bisa dipakai langsung untuk masalah orang lain. Decision matrix juga tidak menggantikan pertimbangan nilai yang sulit diukur, seperti tidur cukup dan relasi kelompok; karena itu kriteria “Aman” dan alasan kualitatif tetap dipakai. Draf S-P02 disusun dengan bantuan AI, tetapi setiap angka dihitung ulang oleh manusia. Prinsip etikanya tegas: AI boleh menawarkan bobot awal dan membantu menghitung, tetapi tidak memilihkan solusi. Keputusan, termasuk apakah akan meminta perpanjangan kepada pengampu, adalah hak mahasiswa sendiri."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#memulai-action",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#memulai-action",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Memulai (Action)",
+    "text": "Memulai (Action)\nDalam 15–30 menit, mahasiswa dapat:\n\nMembuka Google Sheets atau LibreOffice Calc, lalu menulis tiga alternatif untuk masalahnya sendiri, termasuk satu yang sederhana (5 menit).\nMenulis 3–5 kriteria dan bobotnya, memastikan =SUM(B2:F2) bernilai 1, lalu mencatat bahwa bobot disetujui sebelum skor (5 menit).\nMengisi skor 1–5 memakai rubrik patokan, lalu menghitung total dengan =SUMPRODUCT(B$2:F$2;B3:F3) (5–10 menit).\nMenurunkan satu bobot sebesar 0,10, membagi semua bobot dengan jumlah barunya, lalu melihat apakah peringkat berubah (5–10 menit).\nMenulis tiga kalimat keputusan, dengan alasan kualitatif bila selisih skor kecil.\n\nTutorial lengkapnya ada di S-P02 (topics/06-academic-problem-solving/02-skills/06-02-02-s-p02.qmd, PR #28). Masukan dan hasil uji dari pengguna lain dapat dikirim lewat Issue di repositori kelas."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#penutup-dan-refleksi-integritas-ai",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#penutup-dan-refleksi-integritas-ai",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Penutup dan refleksi integritas AI",
+    "text": "Penutup dan refleksi integritas AI\nS-P02 tidak menjanjikan keputusan yang selalu benar. Sejalan dengan gagasan satisficing, yaitu memilih alternatif yang cukup baik dan bukan selalu yang optimal (Simon, 1956), tujuannya adalah keputusan yang cukup baik dengan alasan yang terbuka. Yang ditawarkan adalah cara memilih yang terbuka: bobot ditetapkan lebih dulu, angka bisa dicek ulang, kerapuhan pilihan terlihat lewat uji sensitivitas, dan keputusan akhir tetap milik pengguna. Dari sisi integritas, pelajaran terpenting dalam pengerjaan artefak ini adalah bahwa keluaran AI yang tampak rapi tetap bisa kontradiktif. Contohnya, draf awal rubrik skor Dampak bertentangan dengan skor yang diberikan untuk alternatif D. Ketidakcocokan itu baru ditemukan saat pemeriksaan konsistensi tim, lalu diperbaiki. Review dari Tim 01 kemudian menemukan dua catatan yang belum dicocokkan dengan C-P01; keduanya juga sudah diperbaiki. Karena itu setiap angka dan klaim dalam artefak dan tulisan ini diperiksa ulang oleh manusia sebelum dipublikasikan."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#daftar-pustaka",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#daftar-pustaka",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Daftar pustaka",
+    "text": "Daftar pustaka\nBelton, V., & Stewart, T. J. (2002). Multiple criteria decision analysis: An integrated approach. Springer. https://doi.org/10.1007/978-1-4615-1495-4\nEdwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. Organizational Behavior and Human Decision Processes, 60(3), 306–325. https://doi.org/10.1006/obhd.1994.1087\nInternational Organization for Standardization. (2018). ISO 31000:2018 Risk management – Guidelines. https://www.iso.org/standard/65694.html\nSimon, H. A. (1956). Rational choice and the structure of the environment. Psychological Review, 63(2), 129–138. https://doi.org/10.1037/h0042769"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#catatan-atribusi-ai",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#catatan-atribusi-ai",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Catatan atribusi AI",
+    "text": "Catatan atribusi AI\n\nPeran AI: membantu menyusun draf kerangka dan kalimat tulisan ini dari isi artefak S-P02 dan catatan uji Tim 12.\nPemeriksaan manusia: Owen Reyhan Martua Pasaribu mencocokkan setiap angka dengan S-P02, C-P01, review Tim 01 di PR #28, dan showcase Tim 12 (bagian uji U03–U04), serta membuka setiap tautan referensi.\nBatasan: angka contoh berasal dari kasus ilustrasi C-P01, bukan data lapangan. Hasil uji U06 belum tersedia."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-s-p02.html#tabel-pemetaan-taida",
+    "href": "portfolio/UAS/paper-taida-s-p02.html#tabel-pemetaan-taida",
+    "title": "Memilih Solusi dengan Decision Matrix Berbobot",
+    "section": "Tabel pemetaan TAIDA",
+    "text": "Tabel pemetaan TAIDA\n\n\n\n\n\n\n\n\nUnsur TAIDA\nBagian tulisan\nIsi utama\n\n\n\n\nAttention\nPendahuluan\nDilema memilih di antara empat alternatif saat tenggat menumpuk\n\n\nTarget\nPendahuluan\nMahasiswa S1 tingkat 1–2; tiga kemampuan yang bisa diperiksa\n\n\nInterest\nKonteks masalah\nKendala vs akar penyebab; bobot setelah skor; uji sensitivitas terlewat (U03)\n\n\nDesire\nArtefak sebagai solusi\nSepuluh langkah S-P02, contoh A–D, pengecekan ulang Tim 01, hitung ulang U04, batasan dan etika AI\n\n\nAction\nMemulai\nLima langkah 15–30 menit di spreadsheet, tautan ke S-P02 dan Issue"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",
