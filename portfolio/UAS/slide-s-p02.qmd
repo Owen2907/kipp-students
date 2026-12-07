@@ -18,12 +18,13 @@ flowchart LR
   E --> F["Keputusan beralasan dan bisa dicek"]
 ```
 
+- Fokus: problem akademik, tumpukan tenggat tugas kuliah
 - Dilema: bukan kurang ide, tetapi cara memilih
 - Target: mahasiswa S1 tingkat 1–2
 - Hasil: matriks berbobot, uji sensitivitas, tabel risiko
 
 ::: {.notes}
-Bayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Biasanya ide solusi sudah ada: membuat peta beban kerja, kontrak kelompok, pengingat otomatis, atau meminta perpanjangan tenggat. Masalahnya ada di cara memilih. Ada dua jalan pintas yang sering dipakai. Pertama, memilih ide yang pertama terpikir. Kedua, mengetik "pilihkan saja" ke chatbot. Dua-duanya cepat, tetapi alasannya tidak terlihat dan tidak bisa dicek. Artefak saya, S-P02, menawarkan jalan ketiga, yaitu decision matrix berbobot. Sasarannya mahasiswa tingkat satu dan dua. Setelah praktik sekitar enam puluh menit, mereka punya tiga hal untuk masalahnya sendiri: tabel skor berbobot, uji sensitivitas, dan tabel risiko. Dengan tiga hal itu, keputusan mereka punya alasan yang bisa ditunjukkan dan diperiksa orang lain, bukan sekadar perasaan atau jawaban mesin.
+Bayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Biasanya ide solusi sudah ada: membuat peta beban kerja, kontrak kelompok, pengingat otomatis, atau meminta perpanjangan tenggat. Masalahnya ada di cara memilih, dan inilah problem akademik yang saya angkat. Ada dua jalan pintas yang sering dipakai. Pertama, memilih ide yang pertama terpikir. Kedua, mengetik "pilihkan saja" ke chatbot. Dua-duanya cepat, tetapi alasannya tidak terlihat dan tidak bisa dicek. Artefak saya, S-P02, menawarkan jalan ketiga, yaitu decision matrix berbobot. Sasarannya mahasiswa tingkat satu dan dua. Setelah praktik sekitar enam puluh menit, mereka punya tiga hal untuk masalahnya sendiri: tabel skor berbobot, uji sensitivitas, dan tabel risiko. Dengan tiga hal itu, keputusan mereka punya alasan yang bisa ditunjukkan dan diperiksa orang lain, bukan sekadar perasaan atau jawaban mesin.
 :::
 
 ## Akar masalah dan risiko AI {.smaller}

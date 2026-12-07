@@ -5,6 +5,22 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [S-P02 di PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) · [Paper TAIDA S-P02](paper-taida-s-p02.qmd) · [Slide 5 menit S-P02](slide-s-p02.qmd). Showcase Tema 06 (Tim 11 dan Tim 12 bersama) **belum berlangsung**; tanggal, format, dan durasinya belum diumumkan.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+**Bagian Owen dalam showcase tema.** Menjawab pertanyaan showcase nomor 3, "mengapa strategi tertentu dipilih", lewat S-P02:
+
+- **Kebutuhan pengguna:** mahasiswa dengan tenggat menumpuk cenderung memilih solusi pertama yang terpikir atau meminta AI memilihkan.
+- **Peragaan:** decision matrix di spreadsheet — bobot ditetapkan dan disetujui sebelum skor, total dengan `SUMPRODUCT`, lalu satu bobot diubah ±0,10 dan dinormalisasi untuk melihat apakah peringkat berubah.
+- **Hasil uji:** pada kasus C-P01, A tetap peringkat 1 di kesepuluh variasi; B dan C tidak bisa dibedakan dengan skor, sehingga B dipilih dengan alasan kualitatif. Perhitungan ini dikonfirmasi ulang oleh reviewer Tim 01.
+- **Perubahan:** rubrik skor Dampak diselaraskan; dua catatan Tim 11 dicocokkan setelah review Tim 01.
+- **Keterbatasan:** uji pengguna sasaran (U06) belum ada; angka contoh berasal dari satu kasus.
+
+**TAIDA dalam penyajian:** Attention (dilema memilih solusi), Target (mahasiswa S1 tingkat 1–2), Interest (bobot setelah skor dan sensitivitas yang terlewat), Desire (sepuluh langkah S-P02 dan buktinya), Action (mulai dalam 15 menit di spreadsheet). Rinciannya ada di tabel pemetaan TAIDA pada paper.
+
+**Peran II, CI, dan AI:**
+
+- **II (kecerdasan individu):** menetapkan bobot, memberi skor, dan mengambil keputusan tetap dilakukan pengguna.
+- **CI (kecerdasan kolektif):** review Tim 01, cek konsistensi ketua tim, dan serah-terima dari Tim 11 memperbaiki isi S-P02.
+- **AI:** membantu menyusun draf dan menghitung; tidak memilihkan alternatif.
+
+**Pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut:** belum ada, karena showcase belum berlangsung. Bagian ini diisi setelah showcase.

@@ -19,6 +19,8 @@ Mahasiswa yang menghadapi beberapa tenggat tugas besar di minggu yang sama serin
 
 Bayangkan empat tugas besar dari mata kuliah berbeda jatuh tempo di minggu yang sama. Ada beberapa pilihan: membuat peta beban kerja semester, membuat kontrak kerja kelompok, memasang pengingat otomatis, atau meminta perpanjangan tenggat. Dilemanya bukan kekurangan ide, tetapi cara memilih di antara ide-ide itu secara jujur. Godaan yang sering muncul ada dua: memilih yang paling cepat terpikir, atau mengetik "pilihkan saja" ke chatbot.
 
+Tulisan ini berfokus pada sebuah problem akademik: bagaimana mahasiswa memilih solusi secara beralasan ketika tenggat tugas kuliah menumpuk, tanpa menyerahkan keputusan itu kepada AI.
+
 Target tulisan ini adalah mahasiswa S1 tingkat 1–2. Setelah mengikuti S-P02, mahasiswa diharapkan mampu (1) menyusun decision matrix berbobot dengan bobot yang disetujui sebelum skor, (2) menjalankan uji sensitivitas dan simulasi untuk melihat apakah pilihannya stabil, dan (3) menulis keputusan beserta alasan kualitatif ketika skor tidak bisa membedakan dua alternatif.
 
 ## Konteks masalah (Interest)
