@@ -18,7 +18,7 @@ Karya diseminasi individual (Bab 6 buku panduan UAS): [Paper TAIDA S-P02](paper-
 ## Pemeriksaan submisi
 
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01, revisi, dan merge PR #28 sudah tercatat; uji pengguna U06 belum.)*
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01, revisi, validator, dan merge PR #28 tercatat. Uji awal oleh satu pengguna di luar tim — AgastyaTristan, Tim 01 — tercatat di Bukti uji S-P02; uji pengguna sasaran U06 menyusul.)*
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Refleksi Owen tersedia; showcase belum berlangsung.)*
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
