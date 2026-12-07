@@ -1,11 +1,11 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Sedang dikerjakan"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 12, Tema 06 *AI for Academic Problem Solving* (tahap Decide). Pemilik portofolio ini: Owen Reyhan Martua Pasaribu (18225081), peran Skill (S-P02). Anggota lain: Muhammad Daffa Aprilianto (ketua), Akmal Nararya Hasan (K-P02), Aqila Zahra Athaya (P-P02), Davin Manuel Halim (uji pengguna dan showcase). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons), PR tim [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28), Issue S-P02 [#58](https://github.com/azral1962/kipp-triune-academic-commons/issues/58). Periode: 5–7 Desember 2026, berlanjut sampai showcase. Status: PR #28 sudah direview Tim 01 dan di-merge ke repo resmi pada 7 Desember 2026; uji pengguna U06 dan showcase belum dilakukan.
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 12, Tema 06 *AI for Academic Problem Solving* (tahap Decide). Pemilik portofolio ini: Owen Reyhan Martua Pasaribu (18225081), peran Skill (S-P02). Anggota lain: Muhammad Daffa Aprilianto (ketua), Akmal Nararya Hasan (K-P02), Aqila Zahra Athaya (P-P02), Davin Manuel Halim (uji pengguna dan showcase). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons), PR tim [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28), Issue S-P02 [#58](https://github.com/azral1962/kipp-triune-academic-commons/issues/58). Periode: 5–7 Desember 2026, berlanjut sampai showcase. Status: PR #28 sudah direview Tim 01 dan di-merge ke repo resmi pada 7 Desember 2026; uji pengguna sasaran U06 belum dilakukan; butir showcase tidak dipakai sesuai arahan ketua tim.
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
@@ -19,8 +19,8 @@ Karya diseminasi individual (Bab 6 buku panduan UAS): [Paper TAIDA S-P02](paper-
 
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01, revisi, validator, dan merge PR #28 tercatat. Uji awal oleh satu pengguna di luar tim — AgastyaTristan, Tim 01 — tercatat di Bukti uji S-P02; uji pengguna sasaran U06 menyusul.)*
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Refleksi Owen tersedia; showcase belum berlangsung.)*
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia. *(Butir showcase tidak dipakai sesuai arahan ketua tim; bahan presentasi S-P02 ada di halaman Showcase. Refleksi Owen ada di halaman Refleksi; refleksi anggota lain ada di portofolio masing-masing.)*
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
