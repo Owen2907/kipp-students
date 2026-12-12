@@ -1,7 +1,7 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Selesai (artefak dibuat, belum dipublikasikan)"
+status: "Selesai (artefak terbit di halaman publik, belum disebar ke target)"
 self_score: "14"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
@@ -23,7 +23,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 :::
 
 ::: {.callout-note title="Status artefak"}
-Artefak publik pada halaman ini **sudah dibuat dalam bentuk visual siap unggah, tetapi belum dipublikasikan**. Karena itu tidak ada data reach, komentar, atau respons publik nyata. Bagian response berisi antisipasi respons dan rencana koreksi, bukan kejadian yang sudah terjadi. Angka 25% dan 15% berasal dari catatan dan target pada Minggu 7, 9, dan 11, bukan hasil yang sudah terbukti di banyak usaha.
+Artefak publik pada halaman ini **terbit di halaman portofolio publik** (<https://owen2907.github.io/kipp-students/portfolio/week-13.html>) sejak 12 Desember 2026, berupa carousel dan panduan singkat dengan template audit di bagian bawah. Artefak **belum disebar ke target public** (pemilik usaha cuci), sehingga belum ada data reach atau respons dari target. Yang sudah ada adalah uji baca ke tiga pembaca umum (teman mahasiswa), dan satu kritik dari uji itu menghasilkan versi 2 untuk slide 3 dan 5. Tabel antisipasi respons berisi kemungkinan respons dari target, bukan kejadian yang sudah terjadi. Angka 25% dan 15% berasal dari catatan dan target pada Minggu 7, 9, dan 11, bukan hasil yang sudah terbukti di banyak usaha.
 :::
 
 ## Public character, target, objective, dan TAIDA map
@@ -40,33 +40,69 @@ Pembelajaran dari pendampingan usaha cuci mobil pada Minggu 6–12 diolah menjad
 | Attention | Pertanyaan yang dekat dengan pengalaman pemilik: "Pernah cek berapa sabun yang dipakai per mobil?" | Pembaca membuka slide berikutnya |
 | Interest | Mekanisme: takaran kira-kira berbeda antar staf, takaran tetap membuat pemakaian bisa dihitung | Muncul pertanyaan soal cara mengukur |
 | Desire | Manfaat realistis dengan batas: pada satu usaha, biaya sabun tercatat sekitar 25% biaya bahan; target penghematan 15% masih target | Pembaca menyatakan ingin mencoba audit |
-| Action | Satu tindakan kecil: catat pemakaian sabun per mobil selama 7 hari pakai template | Template disalin dan dipakai |
+| Action | Satu tindakan kecil: catat sisa sabun saat buka dan tutup selama 7 hari pakai template | Template disalin dan dipakai |
 
-## Public artifact (rancangan) dan sumber evidence
+## Public artifact dan sumber evidence
 
-**Artefak:** carousel 5 slide (1080×1350 px, format feed Instagram/LinkedIn) berjudul *"Cek Dulu Takaran Sabunmu"* dan template audit pemakaian sabun (kolom: hari, jumlah mobil, sabun terpakai dalam ml, ml per mobil). Visual akhir:
+**Artefak:** carousel 5 slide (1080×1350 px, format feed Instagram/LinkedIn) berjudul *"Cek Dulu Takaran Sabunmu"* dan template audit pemakaian sabun harian (ada di bagian panduan publik di bawah). Visual terkini (slide 3 dan 5 sudah versi 2, lihat bagian uji baca):
 
 ::: {layout-ncol=5}
 ![Slide 1](week-13-carousel/slide-1.png)
 
 ![Slide 2](week-13-carousel/slide-2.png)
 
-![Slide 3](week-13-carousel/slide-3.png)
+![Slide 3 (versi 2)](week-13-carousel/slide-3-v2.png)
 
 ![Slide 4](week-13-carousel/slide-4.png)
 
-![Slide 5](week-13-carousel/slide-5.png)
+![Slide 5 (versi 2)](week-13-carousel/slide-5-v2.png)
 :::
 
 Copy inti tiap slide:
 
 > **Slide 1:** "Pernah cek berapa sabun yang habis untuk satu mobil? Di banyak tempat cuci, takarannya masih kira-kira."
 > **Slide 2:** "Di satu usaha cuci mobil yang kami dampingi, catatan pembelian sebulan menunjukkan sabun memakan sekitar 25% biaya bahan. Tiap staf menakar dengan caranya sendiri."
-> **Slide 3:** "Idenya sederhana: takaran yang sama untuk tiap mobil. Bisa pakai pompa dispenser atau gelas takar. Tujuannya pemakaian bisa dihitung, bukan mengurangi busa."
+> **Slide 3 (v2):** "Idenya sederhana: takaran yang sama untuk tiap mobil. Bisa pakai pompa dispenser, atau botol takar yang diisi sebelum jam ramai. Pemakaian bisa dihitung, busa tidak dikurangi, antrean tidak melambat."
 > **Slide 4:** "Ini catatan dari satu usaha, bukan jaminan. Target kami hemat sekitar 15%, dan angka itu belum terbukti untuk usaha lain. Mobil yang sangat berlumpur tetap boleh diberi takaran tambahan."
-> **Slide 5:** "Coba catat pemakaian sabun per mobil selama 7 hari. Template gratis di link bio. Hasilnya untuk kamu sendiri, tidak perlu dikirim ke siapa pun."
+> **Slide 5 (v2):** "Coba catat 7 hari. Tidak perlu mengukur tiap mobil: cek sisa sabun saat buka dan tutup, lalu bagi jumlah mobil hari itu. Template gratis di link bio. Hasilnya untuk kamu sendiri, tidak perlu dikirim ke siapa pun."
 
 **Sumber evidence:** catatan pembelian bahan satu bulan yang diizinkan pemilik (Minggu 7), target efisiensi dan threshold evidence (Minggu 9), serta kesepakatan dan catatan dissent staf soal kondisi ekstrem (Minggu 11). Nama usaha, alamat, nama pemilik, dan omzet tidak dicantumkan.
+
+## Panduan publik: Cek Dulu Takaran Sabunmu
+
+*Bagian ini adalah artefak publik versi teks yang dituju oleh slide 5. Ditulis untuk pemilik usaha cuci, bukan untuk penilai.*
+
+Banyak tempat cuci motor dan mobil menakar sabun dengan perkiraan. Tiap staf punya kebiasaan sendiri, jadi pemakaian per kendaraan berbeda-beda dan sulit dihitung. Di satu usaha cuci mobil yang saya dampingi, catatan pembelian sebulan menunjukkan sabun memakan sekitar 25% biaya bahan. Angka ini hanya berlaku untuk usaha itu.
+
+Sebelum membeli alat apa pun, coba lihat dulu seberapa besar pemakaian sabun di tempatmu.
+
+**Cara audit 7 hari**
+
+1. Tidak perlu mengukur tiap kendaraan, jadi kerja di jam ramai tetap cepat.
+2. Saat buka, catat isi sabun di wadah (ml). Saat tutup, catat sisanya.
+3. Sabun terpakai = isi awal dikurangi sisa akhir (tambah isi ulang kalau ada).
+4. Bagi sabun terpakai dengan jumlah kendaraan hari itu untuk mendapat ml per kendaraan.
+5. Setelah 7 hari, lihat apakah angkanya naik turun jauh antar hari atau antar staf.
+6. Kalau sangat bervariasi, coba takaran tetap seminggu berikutnya. Agar tidak memperlambat antrean, sabun bisa ditakar ke beberapa botol sebelum jam ramai, lalu staf tinggal ambil satu botol per kendaraan.
+
+**Template (salin ke buku catatan atau spreadsheet):**
+
+| Hari | Tanggal | Staf bertugas | Isi awal (ml) | Isi ulang (ml) | Sisa akhir (ml) | Sabun terpakai (ml) | Jumlah kendaraan | ml per kendaraan | Catatan (hujan, lumpur, ramai) |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| 1 | | | | | | | | | |
+| 2 | | | | | | | | | |
+| 3 | | | | | | | | | |
+| 4 | | | | | | | | | |
+| 5 | | | | | | | | | |
+| 6 | | | | | | | | | |
+| 7 | | | | | | | | | |
+
+**Yang perlu diingat**
+
+- Ini catatan dari satu usaha, bukan jaminan. Hasil di tempatmu bisa berbeda.
+- Target hemat sekitar 15% di usaha tersebut masih target, belum terbukti.
+- Takaran tetap bukan berarti mengurangi busa. Kendaraan yang sangat kotor atau berlumpur tetap boleh diberi takaran tambahan, cukup dicatat di kolom catatan.
+- Data hasil audit untuk kamu sendiri. Tidak perlu dikirim ke siapa pun.
 
 ## Prinsip pesan publik yang dipakai
 
@@ -93,9 +129,45 @@ Copy inti tiap slide:
 
 **Reputation:** draf awal sempat memakai kalimat "Biaya sabun bocor 25% karena takaran kira-kira". Kalimat itu dihapus karena mengklaim sebab dan besaran kebocoran yang tidak pernah diukur. Yang tercatat hanya porsi biaya, bukan berapa yang terbuang. Character *student practitioner* juga dijaga dengan tidak memakai kata "terbukti" atau "pasti".
 
+## Uji baca dan koreksi (12 Desember 2026)
+
+Carousel versi 1 (PDF 5 halaman) dikirim lewat WhatsApp ke tiga pembaca umum, yaitu teman mahasiswa yang **bukan** pemilik usaha cuci. Nama disamarkan atas permintaan mereka. Uji ini menguji keterbacaan pesan, bukan respons target public.
+
+| Pembaca | Pertanyaan | Jawaban (ringkas) | Respons saya | Dampak ke artefak |
+|---|---|---|---|---|
+| A | Inti pesan; batas angka 25% dan 15% | Inti tertangkap (mengukur takaran agar biaya bisa dihitung, bukan mengurangi busa). 25% dibaca sebagai baseline satu usaha, 15% sebagai target yang belum terbukti. | Awalnya saya salah membaca jawabannya sebagai salah tangkap, lalu meralat bahwa batasnya justru sudah terbaca. | Tidak ada perubahan; batas klaim slide 4 terkonfirmasi |
+| B | Inti pesan; batas angka | "jangan lagi menakar sabun cuci mobil pakai feeling staf, tapi mulai ukur dengan alat takar". 25% dibaca sebagai catatan nyata di satu tempat, 15% sebagai target, karena slide 4 menulis "Masih target". | Mengonfirmasi bahwa batas sudah terbaca. | Tidak ada perubahan; slide 4 bekerja seperti yang dimaksud |
+| C | Inti pesan; apa yang membuat ragu mencoba | Inti tertangkap (berhenti menakar pakai feeling, pakai alat takar agar pengeluaran sabun jelas). Lalu: "Ribet pas jam lagi rame-ramenya": staf bekerja cepat pakai feeling saat ramai, dan mengukur tiap mobil bisa memperlambat antrean. | Menjelaskan bahwa audit tidak perlu per mobil (cek sisa sabun saat buka dan tutup) dan sabun bisa ditakar ke botol sebelum jam ramai, lalu bertanya apakah itu masih ribet. | **Koreksi:** slide 3 dan 5 direvisi (v2), langkah audit dan template diganti ke pencatatan awal/akhir hari |
+
+**Putaran kedua dengan Pembaca C:** setelah penjelasan itu, Pembaca C menilai cara baru tidak mengganggu alur kerja saat ramai karena staf tinggal mengambil botol yang sudah ditakar dari pagi atau cukup mengukur sisa sabun saat tutup.
+
+**Apa yang berubah dan kenapa:** versi 1 tanpa sadar menyuruh mengukur tiap mobil, sehingga action yang diminta berbenturan dengan kondisi kerja nyata di jam ramai. Kritik ini tidak terdeteksi oleh screenshot test maupun antisipasi saya, karena keduanya hanya memeriksa salah tafsir makna, bukan beban tindakan. Versi 2 mempertahankan core meaning dan batas klaim, tetapi menurunkan biaya mencoba.
+
+::: {layout-ncol=4}
+![Slide 3 v1](week-13-carousel/slide-3.png)
+
+![Slide 3 v2](week-13-carousel/slide-3-v2.png)
+
+![Slide 5 v1](week-13-carousel/slide-5.png)
+
+![Slide 5 v2](week-13-carousel/slide-5-v2.png)
+:::
+
+Bukti chat (nama dan foto disamarkan):
+
+::: {layout-ncol=3}
+![Pembaca A](week-13-uji-baca/pembaca-a.png)
+
+![Pembaca B](week-13-uji-baca/pembaca-b.png)
+
+![Pembaca C](week-13-uji-baca/pembaca-c.png)
+:::
+
+**Batas bukti:** tiga pembaca adalah teman mahasiswa, bukan pemilik usaha cuci. Jawaban mereka menguji kejelasan pesan dan kelayakan tindakan secara umum, belum membuktikan pemilik usaha akan mencoba audit.
+
 ## Antisipasi respons dan rencana koreksi
 
-Karena belum dipublikasikan, respons berikut adalah antisipasi yang disusun dari catatan Minggu 11 dan pemeriksaan draf, bukan komentar nyata.
+Karena belum disebar ke target, respons berikut adalah antisipasi yang disusun dari catatan Minggu 11 dan pemeriksaan draf. Dari uji baca, kekhawatiran "angka dibaca sebagai janji" tidak muncul pada dua pembaca yang ditanya, sedangkan kekhawatiran baru (beban di jam ramai) muncul dan sudah dikoreksi.
 
 | Kemungkinan respons | Alasan diantisipasi | Rencana respons atau koreksi |
 |---|---|---|
@@ -118,7 +190,7 @@ Karena belum dipublikasikan, respons berikut adalah antisipasi yang disusun dari
 | Person & Character | 3 | Character sesuai authority satu usaha; belum diuji ke audiens nyata |
 | Objective & State | 3 | Objective understanding dan informed trial dengan indikator impact |
 | Repertoire, Language & AI | 3 | Simplification menjaga batas; screenshot test per slide |
-| Response & Adaptation | 3 | Koreksi pra-publikasi dari dissent Minggu 11; respons publik belum ada |
-| Agreement, Action & Relationship | 2 | Satu aksi jelas, tetapi belum dipublikasikan sehingga action belum terjadi |
+| Response & Adaptation | 3 | Kritik Pembaca C direspons, slide 3 dan 5 direvisi, lalu dicek ulang ke pembaca yang sama; respons target public belum ada |
+| Agreement, Action & Relationship | 2 | Satu aksi jelas dan template tersedia, tetapi belum disebar ke target sehingga action belum terjadi |
 
-**Total: 14/20.** Artefak belum dipublikasikan, sehingga bukti respons dan impact belum tersedia.
+**Total: 14/20.** Artefak sudah terbit di halaman publik dan diuji ke tiga pembaca umum, tetapi belum disebar ke target, sehingga bukti respons target dan impact belum tersedia.
