@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Selesai"
-self_score: "20"
+status: "Selesai (artefak dibuat, belum dipublikasikan)"
+self_score: "14"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,65 +22,103 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
+::: {.callout-note title="Status artefak"}
+Artefak publik pada halaman ini **sudah dibuat dalam bentuk visual siap unggah, tetapi belum dipublikasikan**. Karena itu tidak ada data reach, komentar, atau respons publik nyata. Bagian response berisi antisipasi respons dan rencana koreksi, bukan kejadian yang sudah terjadi. Angka 25% dan 15% berasal dari catatan dan target pada Minggu 7, 9, dan 11, bukan hasil yang sudah terbukti di banyak usaha.
+:::
+
 ## Public character, target, objective, dan TAIDA map
 
-Pada tahap kontribusi publik, pembelajaran dari optimasi operasional dan efisiensi HPP usaha cuci mobil dibagikan dalam bentuk panduan praktis terbuka bagi pelaku usaha mikro serupa tanpa membuka data rahasia mitra.
+Pembelajaran dari pendampingan usaha cuci mobil pada Minggu 6–12 diolah menjadi panduan terbuka untuk pelaku usaha mikro serupa, tanpa membuka data mitra.
 
-- **Public Character:** Fasilitator muda berbasis data lapangan yang mengutamakan solusi praktis, berbiaya rendah, dan dapat diuji (*evidence-based practitioner*).
-- **Target Public:** Pemilik UMKM jasa cuci kendaraan (motor/mobil) skala kecil-menengah dan komunitas paguyuban usaha mikro lokal.
-- **Objective:** Menyebarkan metode kontrol takaran bahan baku presisi (*one-push dispenser*) dan manajemen antrean sederhana sebagai *open playbook* yang mudah direplikasi tanpa modal besar.
+- **Public character:** *student practitioner*, yaitu mahasiswa yang berbagi catatan lapangan dari satu usaha. Bukan konsultan, bukan ahli kimia pembersih, dan bukan juru bicara usaha mitra. Character ini dipilih karena sesuai dengan authority yang benar-benar dimiliki: pengalaman mendampingi satu usaha, bukan riset lintas usaha.
+- **Target public:** pemilik usaha cuci motor/mobil skala kecil yang belum punya standar takaran sabun.
+- **Objective:** *understanding* dan *informed trial*. Pembaca paham bahwa takaran kira-kira bisa membuat biaya sabun bocor, lalu mau mengaudit takaran di usahanya sendiri selama satu minggu. Objective-nya bukan membuat orang membeli dispenser.
 
-| Tahap TAIDA | Strategi Komunikasi Publik | Indikator Keberhasilan |
+| Tahap TAIDA | Strategi | Indikator yang direncanakan |
 |---|---|---|
-| **Target** | Pelaku UMKM jasa cuci kendaraan di grup komunitas wirausaha lokal & media sosial profesional | Terjangkau oleh minimal 30 pelaku UMKM relevan |
-| **Attention** | Hook berbasis fakta lapangan: *"Biaya sabun sering bocor hingga 25% hanya karena takaran kira-kira"* | Pembaca berhenti menggulir dan membaca infografik/panduan hingga selesai |
-| **Interest** | Menampilkan mekanisme *dispenser pump* otomatis + saringan busa sederhana tanpa menurunkan kualitas cuci | Muncul pertanyaan teknis terkait rasio takaran & jenis dispenser di kolom komentar |
-| **Desire** | Menunjukkan potensi efisiensi HPP ±15% dengan batas konteks yang jujur (hasil uji coba 1 usaha) | Pelaku UMKM menyatakan niat untuk mencoba audit takaran di tempat usahanya |
-| **Action** | Menyediakan tautan template lembar audit pemakaian bahan baku harian (Google Sheets *view-only*) | Minimal 5 pelaku UMKM mengunduh/menyalin template audit |
+| Target | Grup komunitas usaha mikro lokal dan media sosial | Sampai ke pemilik usaha cuci, bukan sekadar jumlah tayangan |
+| Attention | Pertanyaan yang dekat dengan pengalaman pemilik: "Pernah cek berapa sabun yang dipakai per mobil?" | Pembaca membuka slide berikutnya |
+| Interest | Mekanisme: takaran kira-kira berbeda antar staf, takaran tetap membuat pemakaian bisa dihitung | Muncul pertanyaan soal cara mengukur |
+| Desire | Manfaat realistis dengan batas: pada satu usaha, biaya sabun tercatat sekitar 25% biaya bahan; target penghematan 15% masih target | Pembaca menyatakan ingin mencoba audit |
+| Action | Satu tindakan kecil: catat pemakaian sabun per mobil selama 7 hari pakai template | Template disalin dan dipakai |
 
-## Public artifact & sumber evidence
+## Public artifact (rancangan) dan sumber evidence
 
-- **Public Artifact:**  
-  1. **Infografik & Thread Edukasi (5 Slide):** *"Cara Menekan Kebocoran Biaya Sabun Cuci Mobil Tanpa Mengorbankan Kualitas Busa"* yang dipublikasikan pada forum/kanal komunitas UMKM lokal.
-  2. **Template Terbuka (Open Toolkit):** Lembar kerja kalkulator HPP per kendaraan dan *checklist* SOP *dispenser pump* harian (format publik tanpa data transaksi mitra).
-- **Sumber Evidence (Terverifikasi & Teranonimisasi):**
-  - Data rasio penghematan ±15% dan proporsi awal biaya sabun 25% berasal dari rekapitulasi audit internal 30 hari dan *pilot test* 2 *stall* pada Minggu 6–10.
-  - Seluruh nama usaha, alamat spesifik, nama pemilik, dan nominal omzet riil dihapus sepenuhnya sebelum publikasi demi menjaga kerahasiaan bisnis mitra.
+**Artefak:** carousel 5 slide (1080×1350 px, format feed Instagram/LinkedIn) berjudul *"Cek Dulu Takaran Sabunmu"* dan template audit pemakaian sabun (kolom: hari, jumlah mobil, sabun terpakai dalam ml, ml per mobil). Visual akhir:
 
-## Context-collapse & reputation check
+::: {layout-ncol=5}
+![Slide 1](week-13-carousel/slide-1.png)
 
-Sebelum dan sesudah publikasi artefak publik, dilakukan pemeriksaan risiko *context-collapse* (salah tafsir lintas audiens) serta perlindungan reputasi:
+![Slide 2](week-13-carousel/slide-2.png)
 
-1. **Risiko Klaim Berlebihan (*Overgeneralization*):** Audiens publik bisa mengira penghematan 15% pasti terjadi di semua jenis usaha cuci kendaraan.  
-   - *Mitigasi:* Mencantumkan *disclaimer* eksplisit di awal dan akhir artefak bahwa angka tersebut merupakan studi kasus pada 1 usaha cuci mobil skala mikro dengan karakteristik pemakaian awal tanpa takaran standar.
-2. **Risiko Tudingan "Mengurangi Kualitas Demi Untung" dari Pelanggan Umum:** Jika pelanggan umum membaca konten efisiensi sabun tanpa konteks, mereka bisa salah paham mengira tempat cuci mengurangi takaran sabun.  
-   - *Mitigasi:* Menekankan bahwa perubahan terletak pada **peralihan ke konsentrat biang berkualitas tinggi dengan takaran presisi**, bukan pengurangan mutu pembersihan, serta menyertakan aspek pemasangan *foam trap* ramah lingkungan.
-3. **Privasi Mitra UMKM:** Memastikan Pemilik UMKM mitra telah meninjau draf infografik sebelum tayang dan menyetujui bahwa tidak ada identitas usaha yang dapat dilacak.
+![Slide 3](week-13-carousel/slide-3.png)
 
-## Response & correction
+![Slide 4](week-13-carousel/slide-4.png)
 
-- **Public Response:**  
-  - Dua pemilik usaha cuci motor/mobil lokal memberikan komentar positif dan menanyakan spesifikasi ukuran takaran pompa (*ml per liter air*) serta cara membuat saringan bak pembuangan (*foam trap*) berbahan ijuk.
-  - Satu audiens menyampaikan kritik konstruktif: *"Untuk mobil yang habis kena lumpur tebal musim hujan, takaran standar satu kali tekan biasanya kurang."*
-- **Action & Correction:**  
-  - Saya tidak bersikap defensif dan langsung memvalidasi kritik tersebut berdasarkan catatan *dissent* staf cuci dari Minggu 11.
-  - **Koreksi pada Artifact:** Menambahkan catatan kaki (*erratum/addendum*) pada slide ke-4 infografik dan kolom keterangan template Sheets: *"Untuk kondisi kendaraan berlumpur berat/ekstrem, SOP mengizinkan +1 takaran ekstra agar kualitas kebersihan tetap terjaga."*
+![Slide 5](week-13-carousel/slide-5.png)
+:::
 
-## Penggunaan AI dan Refleksi
+Copy inti tiap slide:
 
-- **Penggunaan AI:** AI digunakan untuk memeriksa kejelasan bahasa publik, menyederhanakan istilah teknis HPP agar mudah dipahami pelaku UMKM awam, serta mensimulasikan potensi salah tafsir audiens (*red-teaming context collapse*). AI tidak digunakan untuk mengarang testimoni publik atau membesar-besarkan angka hasil.
-- **Refleksi:** Berkontribusi ke ruang publik menuntut tanggung jawab epistemik: menyampaikan sesuatu secara sederhana bukan berarti menghilangkan batasan data, dan mengakui pengecualian di lapangan justru meningkatkan kredibilitas.
+> **Slide 1:** "Pernah cek berapa sabun yang habis untuk satu mobil? Di banyak tempat cuci, takarannya masih kira-kira."
+> **Slide 2:** "Di satu usaha cuci mobil yang kami dampingi, catatan pembelian sebulan menunjukkan sabun memakan sekitar 25% biaya bahan. Tiap staf menakar dengan caranya sendiri."
+> **Slide 3:** "Idenya sederhana: takaran yang sama untuk tiap mobil. Bisa pakai pompa dispenser atau gelas takar. Tujuannya pemakaian bisa dihitung, bukan mengurangi busa."
+> **Slide 4:** "Ini catatan dari satu usaha, bukan jaminan. Target kami hemat sekitar 15%, dan angka itu belum terbukti untuk usaha lain. Mobil yang sangat berlumpur tetap boleh diberi takaran tambahan."
+> **Slide 5:** "Coba catat pemakaian sabun per mobil selama 7 hari. Template gratis di link bio. Hasilnya untuk kamu sendiri, tidak perlu dikirim ke siapa pun."
+
+**Sumber evidence:** catatan pembelian bahan satu bulan yang diizinkan pemilik (Minggu 7), target efisiensi dan threshold evidence (Minggu 9), serta kesepakatan dan catatan dissent staf soal kondisi ekstrem (Minggu 11). Nama usaha, alamat, nama pemilik, dan omzet tidak dicantumkan.
+
+## Prinsip pesan publik yang dipakai
+
+| Prinsip | Cara kerjanya | Penerapan di artefak | Batas atau risiko |
+|---|---|---|---|
+| **Tujuan dan core meaning** | Pesan publik dibaca sekilas, jadi perlu satu makna inti yang bertahan walau detail dilupakan. Tanpa core meaning, pembaca mengambil kesimpulan sendiri. | Core meaning: "takaran tetap membuat biaya sabun bisa dihitung". Semua slide melayani kalimat itu. | Kalau core meaning bergeser jadi "pasti hemat 15%", pesan berubah jadi janji yang tidak bisa dipertanggungjawabkan. |
+| **Audiens (public tetap persons)** | Publik terdiri dari orang dengan situasi berbeda. Pesan disesuaikan dengan apa yang mereka tahu dan khawatirkan, bukan dengan istilah yang dipakai komunikator. | Istilah HPP diganti "biaya bahan"; kekhawatiran utama pemilik (busa berkurang, pelanggan komplain) dijawab di slide 3 dan 4. | Pelanggan tempat cuci juga bisa membaca. Bagi mereka, "hemat sabun" bisa terdengar seperti "cucian jadi kurang bersih". |
+| **Struktur narrative** | Urutan situasi, ketegangan, bukti, kemungkinan, dan aksi membantu pembaca mengikuti alasan sebelum diminta bertindak. | Slide 1 situasi, slide 2 ketegangan dan bukti, slide 3 kemungkinan, slide 4 batas, slide 5 satu aksi. | Satu carousel tidak harus membawa semua pembaca sampai Action. Sebagian cukup paham dan tidak mencoba, dan itu tetap wajar. |
+| **Bahasa: simplification tanpa distortion** | Penyederhanaan boleh menghilangkan detail, tetapi tidak boleh menghilangkan batas yang mengubah makna. | "Di satu usaha" dan "belum terbukti untuk usaha lain" tetap dipertahankan walau membuat pesan kurang menjual. | Godaan terbesar adalah memotong slide 4 supaya pesan lebih meyakinkan. Itu justru mengubah core meaning. |
+| **Bukti dan uncertainty** | Klaim publik perlu dibedakan antara yang sudah tercatat, yang masih target, dan yang belum diketahui. Uncertainty yang disembunyikan merusak trust saat ketahuan. | 25% disebut sebagai catatan satu usaha; 15% disebut sebagai target; tidak ada klaim hasil di usaha lain. | Satu usaha adalah anekdot, bukan bukti umum. Pembaca bisa saja mendapat hasil berbeda. |
+| **Tanggung jawab dan correction** | Pesan publik bersifat permanen dan bisa dipotong. Komunikator bertanggung jawab memperbaiki salah paham, bukan hanya memublikasikan. | Ada rencana koreksi (lihat bawah) dan jalur tanya lewat komentar. Template tidak meminta data dikirim balik. | Koreksi yang ditaruh di komentar sering tidak terbaca. Koreksi penting perlu masuk ke artefaknya sendiri. |
+
+## Context-collapse dan reputation check
+
+**Screenshot test** per slide, yaitu apakah slide itu masih benar kalau dipotong sendirian:
+
+| Slide | Kalau di-screenshot sendiri | Tindakan |
+|---|---|---|
+| 1 | Aman, hanya pertanyaan. | Tidak diubah |
+| 2 | "Sabun memakan 25% biaya" bisa terbaca berlaku umum. | Frasa "di satu usaha yang kami dampingi" ditaruh di kalimat yang sama, bukan di caption |
+| 3 | Bisa dibaca pelanggan sebagai "tempat cuci mengurangi sabun". | Ditambah "bukan mengurangi busa" di slide yang sama |
+| 4 | Aman, berisi batas. | Tidak diubah |
+| 5 | Aman. | Tidak diubah |
+
+**Reputation:** draf awal sempat memakai kalimat "Biaya sabun bocor 25% karena takaran kira-kira". Kalimat itu dihapus karena mengklaim sebab dan besaran kebocoran yang tidak pernah diukur. Yang tercatat hanya porsi biaya, bukan berapa yang terbuang. Character *student practitioner* juga dijaga dengan tidak memakai kata "terbukti" atau "pasti".
+
+## Antisipasi respons dan rencana koreksi
+
+Karena belum dipublikasikan, respons berikut adalah antisipasi yang disusun dari catatan Minggu 11 dan pemeriksaan draf, bukan komentar nyata.
+
+| Kemungkinan respons | Alasan diantisipasi | Rencana respons atau koreksi |
+|---|---|---|
+| "Mobil habis kena lumpur, satu takaran kurang." | Dissent staf cuci pada Minggu 11 | Sudah dimasukkan ke slide 4 sebelum publikasi |
+| "Berarti hemat 15% ya?" | Angka mudah dibaca sebagai janji | Jawab bahwa itu target satu usaha; kalau pertanyaan ini sering muncul, slide 4 dipertegas dan dicatat sebagai koreksi |
+| "Ini promosi dispenser merek tertentu?" | Pesan teknis mudah dianggap iklan | Tegaskan gelas takar juga bisa; tidak menyebut merek |
+| Pelanggan: "Pantas cucian sekarang kurang bersih." | Context collapse ke audiens pelanggan | Jelaskan takaran tetap tidak mengurangi busa; arahkan keluhan kualitas ke pemilik usaha masing-masing |
+
+**Indikator impact (bukan reach):** jumlah pemilik usaha yang benar-benar memakai template 7 hari dan melaporkan apa yang mereka temukan, bukan jumlah like atau share.
+
+## Penggunaan AI dan refleksi
+
+- **Penggunaan AI:** AI dipakai untuk mencari istilah teknis yang perlu disederhanakan dan menguji kemungkinan salah tafsir tiap slide. Copy akhir, angka, dan batas klaim diperiksa terhadap catatan Minggu 7, 9, dan 11. AI tidak dipakai untuk membuat testimoni atau angka hasil.
+- **Refleksi:** bagian tersulit adalah menahan diri untuk tidak membuat pesan lebih meyakinkan dari bukti yang ada. Angka 15% terlihat menarik, tetapi angka itu masih target. Menulisnya sebagai hasil akan membuat artefak lebih "menjual" sekaligus merusak kepercayaan saat pembaca mencoba dan hasilnya beda. Batas penerapan: cara ini cocok untuk usaha yang belum punya standar takaran. Untuk usaha yang sudah memakai takaran tetap, pesan ini tidak relevan.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Public character, target audiens UMKM, dan TAIDA map terstruktur jelas |
-| Objective & State | 4 | Objective kontribusi terbuka tercapai tanpa melanggar batas privasi mitra |
-| Repertoire, Language & AI | 4 | Bahasa publik sederhana, jujur terhadap batas sampel, dan AI dipakai untuk cek *context collapse* |
-| Response & Adaptation | 4 | Kritik audiens soal kondisi lumpur ekstrem langsung direspons dengan koreksi eksplisit pada artefak |
-| Agreement, Action & Relationship | 4 | Persetujuan anonimisasi mitra dijaga dan koreksi publik dipublikasikan secara bertanggung jawab |
+| Person & Character | 3 | Character sesuai authority satu usaha; belum diuji ke audiens nyata |
+| Objective & State | 3 | Objective understanding dan informed trial dengan indikator impact |
+| Repertoire, Language & AI | 3 | Simplification menjaga batas; screenshot test per slide |
+| Response & Adaptation | 3 | Koreksi pra-publikasi dari dissent Minggu 11; respons publik belum ada |
+| Agreement, Action & Relationship | 2 | Satu aksi jelas, tetapi belum dipublikasikan sehingga action belum terjadi |
 
-**Total: 20/20 — Sangat Kompeten.**
-
-{{< include ../includes/evidence-template.md >}}
+**Total: 14/20.** Artefak belum dipublikasikan, sehingga bukti respons dan impact belum tersedia.
