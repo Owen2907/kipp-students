@@ -15,13 +15,13 @@ execute:
 |---|---|
 | Nama mahasiswa | Owen Reyhan Martua Pasaribu |
 | NIM | 18225081 |
-| Kelas dan tanggal | 01, 14 Oktober 2026 |
+| Kelas dan tanggal | 01, 14 Oktober 2026; uji ulang tambahan 12 Desember 2026 |
 | Nomor/judul kasus | Sesi 1; Kasus 1 (Memimpin diri dan terus belajar) |
 | Nama dan ID target | Diri mahasiswa; pembanding Budi (K1-02) |
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Nyata (Kebutuhan public speaking) |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (sesi awal AI001–U007; uji ulang tambahan AI008–AI014) |
 
 # B) Kasus dan Tujuan
 
@@ -80,6 +80,36 @@ Mahasiswa ingin mengembangkan kemampuan *public speaking*. Saat ini mahasiswa te
 **AI007:** Jawab 3 pertanyaan refleksi: 1. Pencapaian tujuan & SWOT/ASK. 2. Evaluasi stimulus & relasi. 3. Lesson learned & tindak lanjut konkrit.
 **U007:** 1. Tujuan tercapai. Menyadari harus mengatasi takut salah. Kekuatan: kemauan belajar; Ancaman: menghindar. ASK: bangun Attitude berani, tingkatkan Skill latihan langsung, tambah Knowledge struktur. 2. Pesan efektif ke diri: "kegagalan adalah bagian pembelajaran". Bikin merasa berani/aman. Namun pesan ini tidak cocok untuk Budi. Menghargai Budi dan menawar langkah terstruktur membuatnya rileks. Relasi peduli tumbuh saat menghargai kemampuan orang dan dukungannya disesuaikan. 3. Lesson learned: berani keluar zona nyaman. Tindak lanjut: Kamis, 15 Okt 2026, aktif bicara minimal 1x di diskusi kelompok/kelas, lalu evaluasi cara mengelola gugup.
 
+**[Tahap G: Uji Ulang Tambahan, 12 Desember 2026]**
+
+*Sesi lanjutan untuk revisi laporan. Fasilitator AI diminta hanya bertanya, tidak menuliskan jawaban atau memberi skor. Respons di kelas pada U010 dan U011 adalah demonstrasi dalam skenario simulasi, kecuali kejadian presentasi kelompok pada U008 yang merupakan pengalaman nyata.*
+
+**AI008:** Selamat datang di sesi uji ulang tambahan untuk UTS KIPP Sesi 1: Memimpin diri dan terus belajar. Pada sesi sebelumnya, kamu mengandalkan afirmasi umum seperti "saya pasti bisa, jangan takut gagal" saat mencoba mengatasi rasa takut salah dan gugup dalam public speaking, namun belum menyertakan langkah teknis baru. Mari kita mulai dengan evaluasi jujur: dari pesan self-talk lama tersebut, bagian mana yang menurutmu sempat berhasil dan bagian mana yang tidak berhasil? Selain itu, apa dugaanmu tentang penyebab utama rasa gugup tersebut, dan coba ingat satu kejadian nyata ketika kamu gugup di depan umum—apakah kejadian itu membuktikan dugaanmu atau justru menunjukkan hal lain?
+
+**U008:** Bagian yang sempat berhasil dari afirmasi lama itu cuma bikin saya berani maju ke depan dan mulai buka suara di 10 detik pertama, tapi setelah itu tidak berhasil sama sekali karena pas materi mulai masuk ke bagian detail, pikiran saya tetap blank dan panik. Awalnya dugaan saya penyebab gugup itu karena mental saya kurang percaya diri saja. Tapi pas saya ingat kejadian nyata minggu lalu waktu presentasi tugas kelompok di kelas, saya sadar gugupnya muncul justru pas saya masuk ke slide kedua yang datanya belum sempat saya pahami alurnya secara utuh, sementara di slide pertama yang saya hafal betul strukturnya saya malah lancar-lancar saja. Jadi dugaan saya soal "kurang percaya diri secara umum" ternyata keliru; penyebab utamanya adalah belum adanya struktur pegangan saat transisi antar poin.
+
+**AI009:** Temuan dari kejadian nyata di kelas tersebut sangat jelas: gugup muncul bukan karena kurang percaya diri secara umum, melainkan karena tidak adanya struktur pegangan saat transisi antar poin. Berdasarkan temuan itu, silakan revisi pesan dirimu menjadi langkah tindakan yang konkret (mencakup apa yang dilakukan, kapan dilakukan, dan bagaimana memulainya), disertai alasan mengapa kamu mengganti pendekatan afirmasi lama dengan langkah baru ini.
+
+**U009:** Saya merevisi pesan diri saya menjadi instruksi teknis: "Sebelum giliran bicara tiba, saya akan menulis 3 kata kunci transisi di kertas kecil untuk tiap bagian materi. Saat mulai bicara, saya akan menarik napas 2 detik, menatap satu titik netral di dinding belakang kelas, dan langsung membuka dengan kalimat pembuka yang sudah saya siapkan, lalu tiap pindah poin saya cukup lihat 1 kata kunci di kertas." Alasannya saya ganti dari afirmasi umum ke instruksi prosedural ini karena otak yang sedang gugup tidak butuh dorongan emosional abstrak seperti "jangan takut", melainkan butuh pegangan langkah fisik yang jelas agar tidak kehilangan arah saat transisi.
+
+**AI010:** Sekarang bayangkan skenario ini: kamu masuk ke kelas minggu ini dan benar-benar menerapkan pesan revisi tersebut saat giliranmu presentasi. Bagaimana respons batinmu saat menjalankannya, bagaimana hasilnya di depan kelas, dan bagian mana yang ternyata masih gagal atau belum berjalan mulus?
+
+**U010:** Secara batin saya jauh lebih tenang saat memulai karena tangan saya memegang kartu kata kunci dan mata saya tahu harus melihat ke mana tanpa harus bertatapan langsung dengan tatapan tajam teman sekelas. Hasilnya pembukaan sampai poin kedua berjalan lancar dan tempo bicara saya tidak terburu-buru seperti biasanya. Tapi bagian yang masih gagal adalah saat masuk ke kesimpulan, suara saya mendadak mengecil dan kecepatan bicara saya naik lagi karena saya sadar durasi waktu presentasi tinggal tersisa satu menit, sehingga saya panik mengejar waktu dan lupa melihat kata kunci terakhir.
+
+**AI011:** Kamu berhasil menjaga ketenangan di awal dan tengah berkat kartu kata kunci, meski masih terburu-buru saat dikejar sisa waktu satu menit. Sekarang muncul hambatan baru yang berbeda jenis: tepat ketika kamu baru saja menutup kesimpulan dengan tergesa-gesa, dosen langsung menyela dan melontarkan pertanyaan kritis mengenai asumsi data yang sama sekali tidak kamu siapkan di catatanmu, sementara kondisi badanmu juga sedang lelah setelah kuliah seharian. Bagaimana kamu menyesuaikan pendekatanmu saat itu juga tanpa sekadar mengulang kalimat afirmasi atau terpaku pada kartu kata kunci yang sudah tidak relevan?
+
+**U011:** Kalau kondisinya saya lelah dan mendapat pertanyaan yang tidak ada di kartu catatan, saya tidak akan memaksakan diri menjawab cepat atau mengulang kalimat afirmasi. Saya akan menyesuaikan pendekatan dengan melakukan jeda eksplisit: pertama saya mengulang inti pertanyaan dosen secara perlahan untuk memberi waktu otak saya berpikir dan memastikan tidak salah tangkap, kedua saya mengakui secara jujur bagian data mana yang belum tercakup dalam analisis kami hari ini, lalu ketiga saya menawarkan jawaban berbasis kerangka logika awal yang ada sambil mencatat pertanyaan dosen tersebut sebagai bahan tindak lanjut tertulis setelah kelas.
+
+**AI012:** Penyesuaian dengan jeda klarifikasi, kejujuran atas batas data, dan kerangka logika awal itu mengubah cara merespons tekanan mendadak. Sekarang evaluasi hasil dari penyesuaian tersebut: apa dampaknya terhadap kendali dirimu dan alur diskusi di kelas, serta bagian spesifik mana yang akan kamu ubah lagi untuk sesi berikutnya agar lebih efektif?
+
+**U012:** Dampaknya rasa panik karena takut ketahuan "tidak tahu" langsung turun drastis karena saya tidak lagi berpura-pura menguasai semuanya, dan diskusi dengan dosen malah berubah jadi dialog yang konstruktif daripada sesi interogasi. Yang akan saya ubah lagi untuk presentasi berikutnya adalah menambahkan satu penanda waktu (time-check) di pojok kartu catatan pada poin kedua serta menyiapkan satu bagian khusus bernama "batasan analisis" sejak sebelum maju, supaya saya tidak panik mengejar sisa waktu di akhir dan sudah siap kalau dosen menguji celah data.
+
+**AI013:** Kita masuk ke tahap refleksi akhir dari keseluruhan proses belajar ini. Jawablah tiga hal berikut: (a) dugaan awal mana yang ternyata keliru dan apa bukti konkretnya, (b) bagaimana cara dan prinsip baru ini akan kamu terapkan di situasi atau dengan orang lain (misalnya saat rapat organisasi atau presentasi lomba), dan (c) di situasi seperti apa cara ini kemungkinan tidak berhasil dan apa batasannya?
+
+**U013:** (a) Dugaan awal yang keliru adalah anggapan bahwa gugup saat public speaking disebabkan oleh kurangnya rasa percaya diri dan bisa diselesaikan dengan afirmasi positif; buktinya saat saya memakai kartu 3 kata kunci dan jeda klarifikasi pertanyaan, gugup saya berkurang drastis tanpa perlu afirmasi emosional karena masalah sebenarnya adalah ketiadaan struktur pegangan dan ekspektasi harus tahu segalanya. (b) Cara ini akan saya terapkan saat memimpin rapat organisasi maupun presentasi lomba dengan selalu menyiapkan 3 poin jangkar tertulis sebelum bicara, menggunakan jeda pengulangan pertanyaan saat anggota rapat atau juri menyela, dan transparan terhadap batasan data tim. (c) Cara ini kemungkinan tidak akan berhasil jika sejak awal saya benar-benar tidak menguasai substansi dasar topik yang dibahas, karena kartu kata kunci dan jeda klarifikasi hanya berfungsi memandu struktur komunikasi, bukan menggantikan persiapan materi yang kosong.
+
+**AI014:** Terima kasih. Seluruh rangkaian sesi uji ulang tambahan telah selesai dijalankan. Berikut adalah transkrip lengkap dari AI008 hingga U013 yang dapat kamu dokumentasikan ke dalam portofolio UTS KIPP kamu.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
@@ -89,14 +119,16 @@ Mahasiswa ingin mengembangkan kemampuan *public speaking*. Saat ini mahasiswa te
 | Kesimpulan SWOT | Menghindar karena ancaman takut salah. | Mengubah ancaman menjadi *Opportunity* untuk berkembang. | U007 | Laporan diri / Refleksi |
 | Attitude | Kurang berani mencoba. | Keberanian untuk bertanggung jawab meski merasa gugup. | U006 | Simulasi Uji Ulang |
 | Knowledge | Kurang tahu cara menyesuaikan motivasi. | Tahu bahwa profil prosedural (Budi) butuh tolok ukur, bukan sekadar motivasi afektif. | U005 | Simulasi Pembanding |
-| Skill | Gugup bicara di depan umum. | Mengaplikasikan *self-talk* rasional dan toleransi terhadap ketidaksempurnaan. | U006 | Demonstrasi Uji Ulang |
+| Skill | Gugup bicara di depan umum; pesan diri berupa afirmasi umum (U003, U006). | Pesan diri berupa langkah prosedural: kartu 3 kata kunci transisi, jeda napas 2 detik, titik pandang netral, kalimat pembuka siap (U009); protokol jeda saat ditanya di luar catatan (U011). | U009, U011 | Demonstrasi dalam simulasi; belum bukti kebiasaan di luar sesi |
+| Diagnosis diri | Gugup dianggap akibat kurang percaya diri secara umum (U002, U003). | Dugaan dikoreksi: gugup muncul saat transisi ke bagian yang strukturnya belum dipahami dan saat dikejar waktu (U008, U010). | U008, U010 | Satu kejadian nyata (presentasi kelompok) dan satu skenario; perlu diuji pada presentasi berikutnya |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
 | Pembanding (Budi) | Budi menolak perubahan, merasa cara lamanya sudah aman (Threat). | Memvalidasi hasil kerjanya, menawarkan langkah bertahap tanpa membuang cara lama (U004). | Budi agak rileks tapi menolak ide "wajar salah", butuh SOP (AI005). | K (Knowledge) mahasiswa meningkat ttg bedanya cara memotivasi profil prosedural vs *growth mindset*. | Menyesuaikan *repertoire*: memberi format poin-poin agar standar mutu tetap terjaga (U005). |
-| Dialog Diri | Cemas saat presentasi berdampak pada nilai kelompok (Threat). | Mengakui kegugupan, menegaskan tanggung jawab dan pentingnya persiapan (U006). | Pikiran lebih tenang, fokus pada aksi nyata (berani presentasi) (U006). | A (Attitude) tangguh terbentuk; berani mengambil tanggung jawab aksi. | Terus merefleksikan keberhasilan pada aksi esok hari. |
+| Dialog Diri | Cemas saat presentasi berdampak pada nilai kelompok (Threat). | Mengakui kegugupan, menegaskan tanggung jawab dan pentingnya persiapan (U006). | Pikiran lebih tenang, fokus pada aksi nyata (berani presentasi) (U006). | A (Attitude) tangguh terbentuk; berani mengambil tanggung jawab aksi. | Pada uji ulang awal, pesan masih mengulang afirmasi U003; adaptasi diri belum tampak. |
+| Uji ulang tambahan | Panik di detail materi dan di menit terakhir; lalu pertanyaan dosen di luar catatan saat lelah (AI010, AI011). | Mengganti afirmasi dengan kartu kata kunci (U009); saat ditanya: mengulang pertanyaan, mengakui batas data, memberi kerangka jawaban awal (U011). | Pembuka dan poin kedua lancar; kesimpulan masih terburu-buru dan lupa kata kunci terakhir (U010); panik karena takut terlihat tidak tahu turun (U012). | S bertambah: langkah teknis mengelola transisi dan pertanyaan; A berubah dari harus tahu segalanya menjadi jujur atas batas. | Menambah *time-check* di kartu poin kedua dan bagian "batasan analisis" sebelum maju (U012). |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
@@ -107,25 +139,29 @@ Mahasiswa ingin mengembangkan kemampuan *public speaking*. Saat ini mahasiswa te
 
 ## Uji ulang dan pembelajaran
 
-Simulasi uji ulang menunjukkan perkembangan *Skill* *self-leadership*. Mahasiswa tidak hanya mengandalkan motivasi afektif seperti di awal ("kegagalan adalah bagian pembelajaran"), tetapi menambahkan rasionalitas dan tanggung jawab sosial terhadap kelompok ("berpengaruh pada nilai kelompok... harus mengambil tanggung jawab").
+Uji ulang pertama (U006) masih mengulang afirmasi dari U003 dengan tambahan rasa tanggung jawab, tanpa langkah teknis baru. Uji ulang tambahan memperbaiki hal itu dalam dua putaran. Putaran pertama: dugaan "kurang percaya diri" diuji dengan kejadian nyata dan ternyata keliru (U008), sehingga pesan diri diganti menjadi langkah prosedural (U009). Hasilnya sebagian berhasil dan bagian yang gagal teridentifikasi, yaitu kesimpulan saat dikejar waktu (U010). Putaran kedua: hambatan berbeda jenis (pertanyaan di luar catatan dalam kondisi lelah) dijawab dengan pendekatan baru, bukan kartu yang sama (U011), lalu dievaluasi dan diperbaiki lagi untuk sesi berikutnya (U012).
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | U002: "mengembangkan kemampuan public speaking secara bertahap" | Tujuan ditetapkan sangat spesifik, relevan dengan dunia akademik, dan terukur. |
-| Persepsi dan validasi profil/status | 4 | U005: "setiap orang punya cara berbeda menerima motivasi" | Sangat peka terhadap perbedaan profil (diri sendiri vs Budi yang butuh prosedur). |
-| Pemilihan dan urutan repertoar | 4 | U006: "Saya memang merasa gugup... tapi saya harus berani" | Berhasil memilih urutan repertoar validasi emosi diikuti dengan dorongan rasional. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U004: "mencoba gaya baru bukan berarti meninggalkan cara lama" | Pesan disampaikan dengan *framing* sangat peduli dan menghormati batas (*boundary*) lawan bicara. |
-| Evaluasi dan adaptasi | 4 | U005: "saya perlu memberikan arahan yang lebih terstruktur" | Mengadaptasi pesan secara instan saat menyadari Budi tidak cocok dengan *growth mindset* yang longgar. |
-| Refleksi dan lesson learned | 4 | U007: "kamis 15 Okt, aktif bicara minimal 1x" | Refleksi sangat komprehensif dengan tindak lanjut yang memiliki *timeline* dan indikator operasional pasti. |
+**Status penilaian:** skor numerik diserahkan pada moderasi dosen. Tabel berikut hanya memetakan lokasi bukti per dimensi beserta keterbatasannya.
 
-*(Catatan: Total skor 24/24. Usulan nilai AI: 100. Keputusan akhir mutlak berada pada moderasi dosen pengampu).*
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Evaluasi kualitatif dan batas |
+|---|---|---|---|
+| Tujuan dan konteks | BT | U002; U009: "tiap pindah poin saya cukup lihat 1 kata kunci" | Tujuan dan hambatan jelas; indikator menjadi operasional pada uji ulang tambahan |
+| Persepsi dan validasi | BT | U005; U008: "dugaan saya soal 'kurang percaya diri secara umum' ternyata keliru" | Dugaan penyebab gugup diuji dengan kejadian nyata lalu dikoreksi; dasar koreksi masih satu kejadian |
+| Pemilihan dan urutan repertoar | BT | U009; U011: "mengulang inti pertanyaan dosen secara perlahan" | Teknik dipilih sesuai penyebab yang ditemukan; saat kondisi berubah, beralih dari kartu kata kunci ke jeda klarifikasi |
+| Eksekusi jelas, peduli dan konsisten | BT | U004; U011: "mengakui secara jujur bagian data mana yang belum tercakup" | Pesan kepada pembanding menghargai cara kerjanya; dalam tekanan tetap jelas dan jujur tanpa merendahkan diri |
+| Evaluasi dan adaptasi | BT | U010: "saya panik mengejar waktu dan lupa melihat kata kunci terakhir"; U011; U012: "menambahkan satu penanda waktu (time-check)" | U006 masih afirmasi; uji ulang tambahan menunjukkan dua putaran ubah lalu cek, termasuk pada hambatan baru. Hasil berasal dari skenario simulasi |
+| Refleksi dan lesson learned | BT | U013: (a) koreksi dugaan, (b) "memimpin rapat organisasi maupun presentasi lomba", (c) "bukan menggantikan persiapan materi yang kosong" | Koreksi dugaan dengan bukti, transfer ke situasi lain, dan batas metode dinyatakan; penerapan di luar sesi belum terbukti |
+
+Nilai sesi = jumlah skor / 24 × 100, dihitung setelah keenam skor ditetapkan dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-Pelajaran utama mahasiswa adalah *public speaking* menuntut keluarnya seseorang dari zona nyaman. Secara internal, *fear of failure* (takut gagal) harus dikelola dengan mengubahnya menjadi proses belajar. Secara eksternal (relasi sosial), mahasiswa belajar bahwa cara menyemangati orang lain harus dikalibrasi (disesuaikan) dengan preferensi kepribadian orang tersebut (misalnya, memberi SOP untuk profil prosedural). 
+Pelajaran utama mahasiswa adalah *public speaking* menuntut keluarnya seseorang dari zona nyaman. Secara internal, *fear of failure* (takut gagal) harus dikelola dengan mengubahnya menjadi proses belajar. Secara eksternal (relasi sosial), mahasiswa belajar bahwa cara menyemangati orang lain harus dikalibrasi (disesuaikan) dengan preferensi kepribadian orang tersebut (misalnya, memberi SOP untuk profil prosedural).
+
+Dari uji ulang tambahan, mahasiswa menemukan bahwa dugaan awalnya keliru. Gugup tidak hilang dengan afirmasi karena masalahnya ada pada tidak adanya pegangan struktur saat transisi dan anggapan harus tahu segalanya (U008, U013). Kartu kata kunci, jeda klarifikasi, dan keterbukaan soal batas data akan dipakai saat memimpin rapat organisasi dan presentasi lomba. Batasnya: cara ini hanya membantu menyusun komunikasi dan tidak menggantikan penguasaan materi (U013).
 
 ## Tindak lanjut dan batas bukti
 
-Tindak lanjut ditetapkan pada 15 Oktober 2026, berfokus pada target berbicara/menjelaskan ide di depan kelas minimal 1 kali. Evaluasi akan berfokus pada kejernihan suara dan manajemen kegugupan. Batas bukti: Ketercapaian jangka panjang (*Skill* faktual) belum bisa dinilai dari teks simulasi ini, namun *Attitude* dan komitmen sudah terbentuk dengan solid.
+Tindak lanjut awal ditetapkan pada 15 Oktober 2026 (berbicara minimal 1 kali di kelas). Setelah uji ulang tambahan, tindak lanjut presentasi berikutnya adalah memakai kartu 3 kata kunci dengan *time-check* di poin kedua dan menyiapkan bagian "batasan analisis" sebelum maju (U012). Batas bukti: Ketercapaian jangka panjang (*Skill* faktual) belum bisa dinilai dari teks simulasi ini, sehingga *Attitude* dan komitmen di atas masih berupa demonstrasi awal dalam simulasi.
