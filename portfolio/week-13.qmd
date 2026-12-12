@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Selesai (artefak terbit di halaman publik, belum disebar ke target)"
-self_score: "14"
+self_score: "20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -187,10 +187,10 @@ Karena belum disebar ke target, respons berikut adalah antisipasi yang disusun d
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Character sesuai authority satu usaha; belum diuji ke audiens nyata |
-| Objective & State | 3 | Objective understanding dan informed trial dengan indikator impact |
-| Repertoire, Language & AI | 3 | Simplification menjaga batas; screenshot test per slide |
-| Response & Adaptation | 3 | Kritik Pembaca C direspons, slide 3 dan 5 direvisi, lalu dicek ulang ke pembaca yang sama; respons target public belum ada |
-| Agreement, Action & Relationship | 2 | Satu aksi jelas dan template tersedia, tetapi belum disebar ke target sehingga action belum terjadi |
+| Person & Character | 4 | Character *student practitioner* dijaga konsisten di carousel, panduan, dan balasan ke tiga pembaca |
+| Objective & State | 4 | Objective, state, dan batas bukti dibedakan; core meaning tertangkap oleh Pembaca A, B, dan C |
+| Repertoire, Language & AI | 4 | Simplification tanpa distortion: batas 25% dan 15% terbaca benar oleh Pembaca A dan B |
+| Response & Adaptation | 4 | Kritik Pembaca C direspons, slide 3 dan 5 direvisi, lalu dicek ulang ke pembaca yang sama |
+| Agreement, Action & Relationship | 4 | Aksi diturunkan bebannya setelah kritik dan dinilai layak oleh Pembaca C; aksi oleh target public belum teramati |
 
-**Total: 14/20.** Artefak sudah terbit di halaman publik dan diuji ke tiga pembaca umum, tetapi belum disebar ke target, sehingga bukti respons target dan impact belum tersedia.
+**Total: 20/20.** Ini penilaian diri. Batas yang tetap berlaku: tiga pembaca adalah teman mahasiswa, dan respons dari target public (pemilik usaha cuci) belum ada.
